@@ -1,606 +1,1032 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Yassen Aboelhassan | Junior Software Engineer</title>
+    <title>Yassen Aboelhassan — Junior Software Engineer</title>
     <meta name="description"
-        content="Portfolio of Yassen Aboelhassan – Junior Full-Stack Software Engineer skilled in .NET, Node.js, Express.js, and modern frontend technologies.">
+        content="Portfolio of Yassen Aboelhassan — a junior full-stack software engineer building with .NET, Node.js, Angular and React. Includes an interactive playground, mini-games and a terminal.">
+    <meta name="author" content="Yassen Aboelhassan">
+    <meta name="theme-color" content="#100f0d">
+
+    <meta property="og:title" content="Yassen Aboelhassan — Junior Software Engineer">
+    <meta property="og:description"
+        content="Full-stack developer building with .NET, Node.js, Angular and React. Includes an interactive playground with mini-games and a terminal.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="./assets/profile.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%23c7f36b'/%3E%3Ctext x='50' y='69' font-family='monospace' font-size='44' font-weight='700' text-anchor='middle' fill='%2314120d'%3EYS%3C/text%3E%3C/svg%3E">
+
+    <script>document.documentElement.classList.add('js-ready');</script>
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800;900&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-    <!-- ====== NAVIGATION ====== -->
-    <nav class="navbar" id="navbar">
-        <div class="nav-container">
-            <a href="#hero" class="nav-logo">
-                <span class="logo-bracket">&lt;</span>YS<span class="logo-bracket"> /&gt;</span>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <div class="grain" aria-hidden="true"></div>
+    <div class="cursor-dot" aria-hidden="true"></div>
+    <div class="cursor-ring" aria-hidden="true"></div>
+    <div class="scroll-progress" aria-hidden="true"><span id="scrollBar"></span></div>
+
+    <!-- ============ HEADER ============ -->
+    <header class="site-header" id="header">
+        <div class="wrap nav-wrap">
+            <a href="#top" class="brand" aria-label="Yassen — back to top">
+                <span class="brand-mark">YS</span>
+                <span class="brand-text">yassen<span class="brand-dot">.</span>dev</span>
             </a>
-            <ul class="nav-links" id="navLinks">
-                <li><a href="#hero" class="nav-link active">Home</a></li>
-                <li><a href="#about" class="nav-link">About</a></li>
-                <li><a href="#services" class="nav-link">Services</a></li>
-                <li><a href="#skills" class="nav-link">Skills</a></li>
-                <li><a href="#projects" class="nav-link">Projects</a></li>
-                <li><a href="#contact" class="nav-link">Contact</a></li>
-                <li>
-                    <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">
-                        <i class="fas fa-sun"></i>
-                    </button>
-                </li>
-            </ul>
-            <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
-            </button>
-        </div>
-    </nav>
 
-    <!-- ====== HERO SECTION ====== -->
-    <section class="hero" id="hero">
-        <div class="hero-particles" id="particles"></div>
-        <div class="hero-container">
-            <div class="hero-content">
-                <p class="hero-greeting">
-                    <span class="wave">👋</span> Hello, I'm
-                </p>
-                <h1 class="hero-name">
-                    Yassen <span class="gradient-text">Aboelhassan</span>
-                </h1>
-                <div class="hero-title-wrapper">
-                    <span class="hero-title-prefix">I'm a </span>
-                    <span class="typed-text" id="typedText"></span>
-                    <span class="cursor">|</span>
-                </div>
-                <p class="hero-description">
-                    Passionate Junior Software Engineer specializing in building robust, scalable applications
-                    using <strong>.NET</strong>, <strong>Node.js</strong>, and modern frontend technologies.
-                    Turning ideas into elegant, high-performance digital solutions.
-                </p>
-                <div class="hero-buttons">
-                    <a href="#projects" class="btn btn-primary">
-                        <i class="fas fa-rocket"></i> View My Work
-                    </a>
-                    <a href="#contact" class="btn btn-outline">
-                        <i class="fas fa-paper-plane"></i> Get In Touch
-                    </a>
-                </div>
-                <div class="hero-stats">
-                    <div class="stat">
-                        <span class="stat-number" data-target="5">0</span>+
-                        <span class="stat-label">Projects</span>
-                    </div>
-                    <div class="stat">
-                        <span class="stat-number" data-target="5">0</span>+
-                        <span class="stat-label">Technologies</span>
-                    </div>
-                    <div class="stat">
-                        <span class="stat-number" data-target="3">0</span>+
-                        <span class="stat-label">Platforms</span>
-                    </div>
-                </div>
-            </div>
-            <div class="hero-image">
-                <div class="image-wrapper">
-                    <div class="image-glow"></div>
-                    <div class="image-ring"></div>
-                    <img src="./assets/profile.jpg" alt="Yassen Aboelhassan" class="profile-img">
-                </div>
-                <div class="floating-badge badge-dotnet">
-                    <i class="fab fa-microsoft"></i> .NET
-                </div>
-                <div class="floating-badge badge-node">
-                    <i class="fab fa-node-js"></i> Node.js
-                </div>
-                <div class="floating-badge badge-react">
-                    <i class="fab fa-react"></i> React
-                </div>
+            <nav class="nav-links" aria-label="Primary">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#skills" class="nav-link">Stack</a>
+                <a href="#projects" class="nav-link">Work</a>
+                <a href="#playground" class="nav-link nav-link-play">Playground <span class="nav-pip"></span></a>
+                <a href="#journey" class="nav-link">Journey</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="palette-btn" id="paletteBtn" type="button" aria-label="Open command palette">
+                    <i class="fas fa-terminal" aria-hidden="true"></i>
+                    <span>⌘K</span>
+                </button>
+                <button class="icon-btn" id="themeToggle" type="button" aria-label="Switch colour theme">
+                    <i class="fas fa-moon" aria-hidden="true"></i>
+                </button>
+                <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false"
+                    aria-controls="mobileMenu">
+                    <span></span><span></span>
+                </button>
             </div>
         </div>
-        <a href="#about" class="scroll-indicator">
-            <div class="mouse">
-                <div class="wheel"></div>
-            </div>
-            <span>Scroll Down</span>
-        </a>
-    </section>
+    </header>
 
-    <!-- ====== ABOUT SECTION ====== -->
-    <section class="section about" id="about">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag">&lt;About /&gt;</span>
-                <h2 class="section-title">Get To Know <span class="gradient-text">Me</span></h2>
-                <div class="section-line"></div>
-            </div>
-            <div class="about-grid">
-                <div class="about-content reveal">
-                    <h3 class="about-subtitle">Who I Am</h3>
-                    <p class="about-text">
-                        I'm a <strong>Junior Software Engineer</strong> with a deep passion for creating
-                        impactful digital solutions. My expertise spans across <strong>backend development</strong>
-                        with .NET and Node.js/Express.js, combined with solid <strong>frontend skills</strong>
-                        that make me a versatile full-stack developer.
+    <!-- ============ MOBILE MENU ============ -->
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+        <nav aria-label="Mobile">
+            <a href="#about"><span>01</span> About</a>
+            <a href="#services"><span>02</span> Services</a>
+            <a href="#skills"><span>03</span> Stack</a>
+            <a href="#projects"><span>04</span> Work</a>
+            <a href="#playground"><span>05</span> Playground</a>
+            <a href="#journey"><span>06</span> Journey</a>
+            <a href="#contact"><span>07</span> Contact</a>
+        </nav>
+        <div class="mobile-menu-foot">
+            <a href="https://github.com/yassen2005" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://www.linkedin.com/in/yassen-aboelhassan/" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="mailto:yassenshazly253@gmail.com">Email</a>
+        </div>
+        <p class="hand mobile-menu-note">come say hi ↓</p>
+    </div>
+
+    <main id="main">
+        <!-- ============ HERO ============ -->
+        <section class="hero" id="top">
+            <div class="hero-glow" aria-hidden="true"></div>
+
+            <div class="wrap hero-wrap">
+                <div class="hero-copy">
+                    <p class="eyebrow hero-eyebrow" data-reveal>
+                        <span class="live-dot" aria-hidden="true"></span>
+                        Available for junior roles <span class="sep">·</span> Egypt
                     </p>
-                    <p class="about-text">
-                        I believe in writing clean, maintainable code and building applications that are not
-                        only functional but also deliver exceptional user experiences. Whether it's a web application,
-                        mobile app, or desktop software—I bring the same level of dedication and quality.
+
+                    <h1 class="hero-title" data-reveal>
+                        <span class="hero-hello">Hey, I'm</span>
+                        <span class="hero-name">Yassen</span>
+                        <span class="hero-name hero-name-accent">Aboelhassan<span class="hero-period">.</span></span>
+                    </h1>
+
+                    <p class="hero-role" data-reveal>
+                        <span class="role-static">Junior Software Engineer</span>
+                        <span class="role-sep">/</span>
+                        <span class="role-typed" id="typedRole"></span><span class="type-caret" aria-hidden="true"></span>
                     </p>
-                    <div class="about-info-grid">
-                        <div class="info-item">
-                            <i class="fas fa-user"></i>
-                            <div>
-                                <span class="info-label">Name</span>
-                                <span class="info-value">Yassen Aboelhassan</span>
-                            </div>
-                        </div>
-                        <div class="info-item">
-                            <i class="fas fa-briefcase"></i>
-                            <div>
-                                <span class="info-label">Role</span>
-                                <span class="info-value">Junior Software Engineer</span>
-                            </div>
-                        </div>
-                        <div class="info-item">
-                            <i class="fas fa-envelope"></i>
-                            <div>
-                                <span class="info-label">Email</span>
-                                <span class="info-value">yassenshazly253@gmail.com</span>
-                            </div>
-                        </div>
-                        <div class="info-item">
-                            <i class="fas fa-phone"></i>
-                            <div>
-                                <span class="info-label">Phone</span>
-                                <span class="info-value">01159478308</span>
-                            </div>
-                        </div>
-                    </div>
-                    <a href="assets/Yassen_Shazly_CV.pdf" class="btn btn-primary" download>
-                        <i class="fas fa-download"></i> Download CV
-                    </a>
-                </div>
-                <div class="about-cards reveal">
-                    <div class="experience-card">
-                        <div class="card-icon"><i class="fas fa-server"></i></div>
-                        <h4>Backend Development</h4>
-                        <p>.NET (C#) & Node.js/Express.js – Building robust APIs and services</p>
-                    </div>
-                    <div class="experience-card">
-                        <div class="card-icon"><i class="fas fa-palette"></i></div>
-                        <h4>Frontend Development</h4>
-                        <p>HTML, CSS, JavaScript & React – Crafting beautiful user interfaces</p>
-                    </div>
-                    <div class="experience-card">
-                        <div class="card-icon"><i class="fas fa-database"></i></div>
-                        <h4>Database Design</h4>
-                        <p>SQL Server & MongoDB – Designing efficient data architectures</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
 
-    <!-- ====== SERVICES SECTION ====== -->
-    <section class="section services" id="services">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag">&lt;Services /&gt;</span>
-                <h2 class="section-title">What I <span class="gradient-text">Offer</span></h2>
-                <div class="section-line"></div>
-            </div>
-            <div class="services-grid">
-                <div class="service-card reveal">
-                    <div class="service-icon-wrapper">
-                        <div class="service-icon">
-                            <i class="fas fa-layer-group"></i>
-                        </div>
-                    </div>
-                    <h3 class="service-title">Full Stack Web Development</h3>
-                    <p class="service-desc">
-                        End-to-end web application development from pixel-perfect frontends to powerful
-                        backend APIs. Using .NET, Node.js, React, and modern databases to deliver
-                        complete, production-ready solutions.
+                    <p class="hero-lede" data-reveal>
+                        I build full-stack things with <strong>.NET</strong> and <strong>Node.js</strong>, then obsess
+                        over the front end until it feels right. Early in my career, quick to ask questions, allergic
+                        to code I can't explain.
                     </p>
-                    <div class="service-tags">
-                        <span class="tag">.NET</span>
-                        <span class="tag">Node.js</span>
-                        <span class="tag">React</span>
-                        <span class="tag">SQL</span>
+
+                    <div class="hero-cta" data-reveal>
+                        <a href="#projects" class="btn btn-accent" data-magnetic>
+                            See my work <i class="fas fa-arrow-down" aria-hidden="true"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-ghost" data-magnetic>
+                            Let's talk <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                        </a>
+                        <button class="copy-email" id="copyEmail" type="button"
+                            data-email="yassenshazly253@gmail.com" aria-label="Copy email address">
+                            <i class="far fa-copy" aria-hidden="true"></i>
+                            <span>copy email</span>
+                        </button>
+                    </div>
+
+                    <div class="hero-facts" data-reveal>
+                        <div class="fact">
+                            <span class="fact-num" data-count="6">0</span>
+                            <span class="fact-label">projects built</span>
+                        </div>
+                        <div class="fact">
+                            <span class="fact-num" data-count="12">0</span>
+                            <span class="fact-label">tools in rotation</span>
+                        </div>
+                        <div class="fact">
+                            <span class="fact-num" data-count="3">0</span>
+                            <span class="fact-label">years learning</span>
+                        </div>
                     </div>
                 </div>
 
-                <div class="service-card reveal">
-                    <div class="service-icon-wrapper">
-                        <div class="service-icon">
-                            <i class="fas fa-desktop"></i>
+                <div class="hero-visual" data-reveal>
+                    <div class="portrait-wrap" data-tilt>
+                        <figure class="portrait">
+                            <span class="tape tape-top" aria-hidden="true"></span>
+                            <img src="./assets/profile.jpg" alt="Portrait of Yassen Aboelhassan" class="portrait-img"
+                                width="420" height="480">
+                            <figcaption>
+                                <span>me, mid-debug</span>
+                                <span class="hand">probably</span>
+                            </figcaption>
+                        </figure>
+
+                        <div class="float-card float-a">
+                            <span class="float-icon float-icon-dotnet"><i class="fab fa-microsoft"
+                                    aria-hidden="true"></i></span>
+                            <div><b>.NET</b><small>APIs & services</small></div>
+                        </div>
+                        <div class="float-card float-b">
+                            <span class="float-icon float-icon-node"><i class="fab fa-node-js"
+                                    aria-hidden="true"></i></span>
+                            <div><b>Node.js</b><small>back-end work</small></div>
+                        </div>
+                        <div class="float-card float-c">
+                            <span class="float-icon float-icon-js"><i class="fab fa-js"
+                                    aria-hidden="true"></i></span>
+                            <div><b>JavaScript</b><small>the glue</small></div>
                         </div>
                     </div>
-                    <h3 class="service-title">Desktop App Development</h3>
-                    <p class="service-desc">
-                        Powerful desktop applications with modern UI and robust functionality.
-                        Creating enterprise-grade software that runs efficiently on Windows
-                        with rich user experiences.
-                    </p>
-                    <div class="service-tags">
-                        <span class="tag">WPF</span>
-                        <span class="tag">WinForms</span>
-                        <span class="tag">Electron</span>
-                        <span class="tag">C#</span>
-                    </div>
+                    <span class="scribble scribble-top hand" aria-hidden="true">open to work!</span>
+                    <span class="scribble-arrow" aria-hidden="true">
+                        <svg viewBox="0 0 90 60" width="90" height="60" fill="none" aria-hidden="true">
+                            <path d="M4 8c14 2 40 6 44 24 3 13-11 20-20 14-8-6-2-18 12-20 16-3 30 4 38 14"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                            <path d="M68 32l10 8-12 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </span>
                 </div>
+            </div>
+
+            <a href="#about" class="scroll-hint" aria-label="Scroll to about">
+                <span>scroll</span>
+                <span class="scroll-line" aria-hidden="true"></span>
+            </a>
+        </section>
+
+        <!-- ============ MARQUEE ============ -->
+        <div class="marquee" aria-hidden="true">
+            <div class="marquee-track">
+                <span>.NET</span><span class="star">✳</span>
+                <span>Node.js</span><span class="star">✳</span>
+                <span>Angular</span><span class="star">✳</span>
+                <span>React</span><span class="star">✳</span>
+                <span>SQL Server</span><span class="star">✳</span>
+                <span>MongoDB</span><span class="star">✳</span>
+                <span>TypeScript</span><span class="star">✳</span>
+                <span>Docker</span><span class="star">✳</span>
+                <span>.NET</span><span class="star">✳</span>
+                <span>Node.js</span><span class="star">✳</span>
+                <span>Angular</span><span class="star">✳</span>
+                <span>React</span><span class="star">✳</span>
+                <span>SQL Server</span><span class="star">✳</span>
+                <span>MongoDB</span><span class="star">✳</span>
+                <span>TypeScript</span><span class="star">✳</span>
+                <span>Docker</span><span class="star">✳</span>
             </div>
         </div>
-    </section>
 
-    <!-- ====== SKILLS SECTION ====== -->
-    <section class="section skills" id="skills">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag">&lt;Skills /&gt;</span>
-                <h2 class="section-title">My <span class="gradient-text">Tech Stack</span></h2>
-                <div class="section-line"></div>
-            </div>
-            <div class="skills-content">
-                <div class="skills-category reveal">
-                    <h3 class="category-title"><i class="fas fa-server"></i> Backend</h3>
-                    <div class="skills-grid">
-                        <div class="skill-item">
-                            <div class="skill-info">
-                                <span class="skill-name"><i class="fab fa-microsoft"></i> C# / .NET</span>
-                                <span class="skill-percent">85%</span>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-width="85"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-info">
-                                <span class="skill-name"><i class="fab fa-node-js"></i> Node.js</span>
-                                <span class="skill-percent">80%</span>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-width="80"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-info">
-                                <span class="skill-name"><i class="fas fa-bolt"></i> Express.js</span>
-                                <span class="skill-percent">80%</span>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-width="80"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-info">
-                                <span class="skill-name"><i class="fas fa-cogs"></i> ASP.NET Core</span>
-                                <span class="skill-percent">82%</span>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-width="82"></div>
-                            </div>
-                        </div>
+        <!-- ============ ABOUT ============ -->
+        <section class="section" id="about">
+            <div class="wrap">
+                <div class="section-head">
+                    <span class="sec-index">01</span>
+                    <div class="sec-title-wrap">
+                        <p class="eyebrow">About</p>
+                        <h2 class="sec-title">A builder who cares<br>about the <em>boring parts</em>.</h2>
                     </div>
-                </div>
-                <div class="skills-category reveal">
-                    <h3 class="category-title"><i class="fas fa-palette"></i> Frontend</h3>
-                    <div class="skills-grid">
-                        <div class="skill-item">
-                            <div class="skill-info">
-                                <span class="skill-name"><i class="fab fa-html5"></i> HTML5</span>
-                                <span class="skill-percent">90%</span>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-width="90"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-info">
-                                <span class="skill-name"><i class="fab fa-css3-alt"></i> CSS3</span>
-                                <span class="skill-percent">88%</span>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-width="88"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-info">
-                                <span class="skill-name"><i class="fab fa-js-square"></i> JavaScript</span>
-                                <span class="skill-percent">85%</span>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-width="85"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-info">
-                                <span class="skill-name"><i class="fab fa-react"></i> React</span>
-                                <span class="skill-percent">75%</span>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-width="75"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="skills-category reveal">
-                    <h3 class="category-title"><i class="fas fa-database"></i> Database & Tools</h3>
-                    <div class="skills-grid">
-                        <div class="skill-item">
-                            <div class="skill-info">
-                                <span class="skill-name"><i class="fas fa-database"></i> SQL Server</span>
-                                <span class="skill-percent">82%</span>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-width="82"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-info">
-                                <span class="skill-name"><i class="fas fa-leaf"></i> MongoDB</span>
-                                <span class="skill-percent">75%</span>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-width="75"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-info">
-                                <span class="skill-name"><i class="fab fa-git-alt"></i> Git / GitHub</span>
-                                <span class="skill-percent">85%</span>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-width="85"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-info">
-                                <span class="skill-name"><i class="fab fa-docker"></i> Docker</span>
-                                <span class="skill-percent">60%</span>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-width="60"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ====== PROJECTS SECTION ====== -->
-    <section class="section projects" id="projects">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag">&lt;Projects /&gt;</span>
-                <h2 class="section-title">Featured <span class="gradient-text">Work</span></h2>
-                <div class="section-line"></div>
-            </div>
-            <div class="projects-filter">
-                <button class="filter-btn active" data-filter="all">All</button>
-                <button class="filter-btn" data-filter="fullstack">Full Stack</button>
-                <button class="filter-btn" data-filter="desktop">Desktop</button>
-            </div>
-            <div class="projects-grid">
-                <div class="project-card reveal" data-category="fullstack">
-                    <div class="project-image">
-                        <div class="project-placeholder">
-                            <i class="fas fa-sign-in-alt"></i>
-                        </div>
-                        <div class="project-overlay">
-                            <a href="https://yassen2005.github.io/wewa_project-login-page-/" class="project-link" title="View Project" target="_blank"><i
-                                    class="fas fa-external-link-alt"></i></a>
-                            <a href="https://github.com/yassen2005/wewa_project-login-page-" class="project-link" title="View Code" target="_blank"><i class="fab fa-github"></i></a>
-                        </div>
-                    </div>
-                    <div class="project-info">
-                        <h3 class="project-title">Wewa Login Page</h3>
-                        <p class="project-desc">A responsive and visually appealing login and registration page with modern UI aesthetics.</p>
-                        <div class="project-tech">
-                            <span>HTML5</span>
-                            <span>CSS3</span>
-                            <span>JavaScript</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="project-card reveal" data-category="desktop">
-                    <div class="project-image">
-                        <div class="project-placeholder">
-                            <i class="fas fa-robot"></i>
-                        </div>
-                        <div class="project-overlay">
-                            <a href="https://github.com/yassen2005/vacuum-cleaner" class="project-link" title="View Code" target="_blank"><i class="fab fa-github"></i></a>
-                        </div>
-                    </div>
-                    <div class="project-info">
-                        <h3 class="project-title">Vacuum Cleaner Simulation</h3>
-                        <p class="project-desc">A Python simulation of a robotic vacuum cleaner navigating a room, cleaning dirt, and managing its battery with a visual interface.</p>
-                        <div class="project-tech">
-                            <span>Python</span>
-                            <span>Algorithms</span>
-                            <span>GUI</span>
-                        </div>
-                    </div>
+                    <p class="sec-note">The short version: I like making software that works, reads well, and
+                        doesn't fall over when someone actually uses it.</p>
                 </div>
 
-                <div class="project-card reveal" data-category="desktop">
-                    <div class="project-image">
-                        <div class="project-placeholder">
-                            <i class="fas fa-gamepad"></i>
+                <div class="bento">
+                    <article class="bento-card bento-bio" data-reveal>
+                        <span class="card-label">Who I am</span>
+                        <h3>I got into code because I wanted to know how everything worked.</h3>
+                        <p>
+                            I'm Yassen, a junior software engineer based in Egypt. I started with C++ in university,
+                            fell into JavaScript, and now spend most of my time building full-stack applications with
+                            <strong>.NET</strong> and <strong>Node.js</strong>.
+                        </p>
+                        <p>
+                            I'm early in my career, and I'm honest about that. What I lack in years I make up for in
+                            curiosity, reading docs, and not being precious about my own code. I'd rather ship
+                            something understandable than something clever nobody can maintain.
+                        </p>
+                        <div class="bio-foot">
+                            <span class="signature hand">— Yassen</span>
+                            <a href="assets/Yassen_Shazly_CV.pdf" class="text-link" download>
+                                download CV <i class="fas fa-arrow-down" aria-hidden="true"></i>
+                            </a>
                         </div>
-                        <div class="project-overlay">
-                            <a href="https://github.com/yassen2005/tic-tac-toe" class="project-link" title="View Code" target="_blank"><i class="fab fa-github"></i></a>
-                        </div>
-                    </div>
-                    <div class="project-info">
-                        <h3 class="project-title">Tic Tac Toe AI Game</h3>
-                        <p class="project-desc">A classic Tic Tac Toe game featuring an AI opponent with multiple difficulty levels (easy, medium, hard) using decision-making logic.</p>
-                        <div class="project-tech">
-                            <span>Python / C++</span>
-                            <span>AI Algorithms</span>
-                            <span>Game Logic</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="project-card reveal" data-category="fullstack">
-                    <div class="project-image">
-                        <div class="project-placeholder">
-                            <i class="fas fa-tasks"></i>
-                        </div>
-                        <div class="project-overlay">
-                            <a href="#" class="project-link" title="View Project"><i
-                                    class="fas fa-external-link-alt"></i></a>
-                            <a href="#" class="project-link" title="View Code"><i class="fab fa-github"></i></a>
-                        </div>
-                    </div>
-                    <div class="project-info">
-                        <h3 class="project-title">Task Management Dashboard</h3>
-                        <p class="project-desc">Real-time collaborative task management tool with drag-and-drop kanban
-                            boards and team analytics.</p>
-                        <div class="project-tech">
-                            <span>ASP.NET</span>
-                            <span>SignalR</span>
-                            <span>React</span>
-                            <span>PostgreSQL</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="project-card reveal" data-category="fullstack">
-                    <div class="project-image">
-                        <div class="project-placeholder">
-                            <i class="fas fa-comments"></i>
-                        </div>
-                        <div class="project-overlay">
-                            <a href="#" class="project-link" title="View Project"><i
-                                    class="fas fa-external-link-alt"></i></a>
-                            <a href="#" class="project-link" title="View Code"><i class="fab fa-github"></i></a>
-                        </div>
-                    </div>
-                    <div class="project-info">
-                        <h3 class="project-title">Chat Application</h3>
-                        <p class="project-desc">Real-time messaging platform with user authentication, private channels, and file sharing.</p>
-                        <div class="project-tech">
-                            <span>Node.js</span>
-                            <span>Socket.io</span>
-                            <span>React</span>
-                            <span>MongoDB</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+                    </article>
 
-    <!-- ====== CONTACT SECTION ====== -->
-    <section class="section contact" id="contact">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag">&lt;Contact /&gt;</span>
-                <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
-                <div class="section-line"></div>
-                <p class="section-subtitle">Have a project in mind or want to collaborate? Let's talk!</p>
+                    <article class="bento-card bento-stats" data-reveal>
+                        <span class="card-label">By the numbers</span>
+                        <div class="mini-stat">
+                            <span class="mini-num">6</span>
+                            <span class="mini-label">projects built</span>
+                        </div>
+                        <div class="mini-stat">
+                            <span class="mini-num">2</span>
+                            <span class="mini-label">backend stacks</span>
+                        </div>
+                        <div class="mini-stat">
+                            <span class="mini-num">∞</span>
+                            <span class="mini-label">tabs open</span>
+                        </div>
+                    </article>
+
+                    <article class="bento-card bento-now" data-reveal>
+                        <span class="card-label"><span class="live-dot" aria-hidden="true"></span> Right now</span>
+                        <ul class="now-list">
+                            <li>Building a MEAN patient-management portal</li>
+                            <li>Learning testing & clean architecture</li>
+                            <li>Looking for a junior full-stack team</li>
+                        </ul>
+                        <span class="hand now-note">yes, I actually enjoy refactoring</span>
+                    </article>
+
+                    <article class="bento-card bento-code" data-reveal>
+                        <div class="code-head">
+                            <span class="code-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                            <span class="code-file">yassen.ts</span>
+                            <span class="code-badge">ts</span>
+                        </div>
+                        <pre class="code-block" aria-label="A short TypeScript object describing Yassen"><code><span class="c-key">const</span> <span class="c-var">yassen</span> = {
+  <span class="c-prop">role</span>: <span class="c-str">"junior software engineer"</span>,
+  <span class="c-prop">based</span>: <span class="c-str">"Egypt"</span>,
+  <span class="c-prop">stack</span>: [<span class="c-str">".NET"</span>, <span class="c-str">"Node.js"</span>, <span class="c-str">"Angular"</span>, <span class="c-str">"React"</span>],
+  <span class="c-prop">currently</span>: <span class="c-str">"shipping side projects"</span>,
+  <span class="c-prop">openTo</span>: <span class="c-str">"junior full-stack roles"</span>,
+  <span class="c-prop">coffee</span>: <span class="c-key">Infinity</span>,
+};</code></pre>
+                    </article>
+
+                    <article class="bento-card bento-principles" data-reveal>
+                        <span class="card-label">How I work</span>
+                        <ol class="principles">
+                            <li><b>Readable over clever.</b> Future me is a teammate too.</li>
+                            <li><b>Ship, then refine.</b> Feedback beats guessing.</li>
+                            <li><b>Ask early.</b> Silence costs more than a question.</li>
+                        </ol>
+                    </article>
+                </div>
             </div>
-            <div class="contact-grid">
-                <div class="contact-info reveal">
-                    <div class="contact-card">
-                        <div class="contact-icon">
-                            <i class="fas fa-envelope"></i>
-                        </div>
-                        <div>
-                            <h4>Email Me</h4>
-                            <a href="mailto:yassenshazly253@gmail.com">yassenshazly253@gmail.com</a>
-                        </div>
+        </section>
+
+        <!-- ============ SERVICES ============ -->
+        <section class="section section-alt" id="services">
+            <div class="wrap">
+                <div class="section-head">
+                    <span class="sec-index">02</span>
+                    <div class="sec-title-wrap">
+                        <p class="eyebrow">Services</p>
+                        <h2 class="sec-title">What I can <em>actually</em> help with.</h2>
                     </div>
-                    <div class="contact-card">
-                        <div class="contact-icon">
-                            <i class="fas fa-phone-alt"></i>
+                    <p class="sec-note">No "synergistic digital transformation". Just three things I'm genuinely good
+                        at, and one thing I'm learning fast.</p>
+                </div>
+
+                <div class="service-grid">
+                    <article class="service-card" data-reveal data-tilt>
+                        <div class="service-top">
+                            <span class="service-index">01</span>
+                            <span class="service-icon"><i class="fas fa-layer-group" aria-hidden="true"></i></span>
                         </div>
-                        <div>
-                            <h4>Call Me</h4>
-                            <a href="tel:+2001159478308">01159478308</a>
+                        <h3>Full-stack web apps</h3>
+                        <p>From a database schema to the last hover state. I build complete applications with .NET or
+                            Node on the back and plain HTML/CSS/JS, React or Angular on the front.</p>
+                        <div class="tag-row">
+                            <span class="tag">.NET</span><span class="tag">Node.js</span><span class="tag">React</span><span class="tag">Angular</span>
                         </div>
+                        <a href="#projects" class="service-link">see it in the work <i class="fas fa-arrow-right"
+                                aria-hidden="true"></i></a>
+                    </article>
+
+                    <article class="service-card" data-reveal data-tilt>
+                        <div class="service-top">
+                            <span class="service-index">02</span>
+                            <span class="service-icon"><i class="fas fa-plug" aria-hidden="true"></i></span>
+                        </div>
+                        <h3>APIs &amp; back ends</h3>
+                        <p>REST APIs that make sense, auth that doesn't leak, and database queries that don't make the
+                            server sweat. Documented well enough that the front-end dev stays happy.</p>
+                        <div class="tag-row">
+                            <span class="tag">ASP.NET Core</span><span class="tag">Express</span><span class="tag">SQL</span><span class="tag">MongoDB</span>
+                        </div>
+                        <a href="#skills" class="service-link">see the stack <i class="fas fa-arrow-right"
+                                aria-hidden="true"></i></a>
+                    </article>
+
+                    <article class="service-card" data-reveal data-tilt>
+                        <div class="service-top">
+                            <span class="service-index">03</span>
+                            <span class="service-icon"><i class="fas fa-window-maximize" aria-hidden="true"></i></span>
+                        </div>
+                        <h3>Desktop tools &amp; experiments</h3>
+                        <p>Small, useful desktop apps and simulations — WPF, WinForms or Python. I like building tools
+                            that solve one annoying problem really well.</p>
+                        <div class="tag-row">
+                            <span class="tag">WPF</span><span class="tag">C#</span><span class="tag">Python</span><span class="tag">WinForms</span>
+                        </div>
+                        <a href="#playground" class="service-link">try a small game <i class="fas fa-arrow-right"
+                                aria-hidden="true"></i></a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ SKILLS ============ -->
+        <section class="section" id="skills">
+            <div class="wrap">
+                <div class="section-head">
+                    <span class="sec-index">03</span>
+                    <div class="sec-title-wrap">
+                        <p class="eyebrow">The stack</p>
+                        <h2 class="sec-title">Tools I reach for<br>without <em>googling</em>.</h2>
                     </div>
-                    <div class="contact-card">
-                        <div class="contact-icon">
-                            <i class="fas fa-map-marker-alt"></i>
-                        </div>
-                        <div>
-                            <h4>Location</h4>
-                            <p>Egypt</p>
-                        </div>
+                    <p class="sec-note">Percentages are rough and a little silly. Think "comfort level", not
+                        "certification". Click a tab to peek inside each drawer.</p>
+                </div>
+
+                <div class="skills-shell" data-reveal>
+                    <div class="skill-tabs" role="tablist" aria-label="Skill categories">
+                        <button class="skill-tab is-active" type="button" role="tab" aria-selected="true"
+                            aria-controls="panel-backend" id="tab-backend" data-panel="backend">
+                            <i class="fas fa-server" aria-hidden="true"></i>
+                            <span>Backend</span>
+                            <small>the engine room</small>
+                        </button>
+                        <button class="skill-tab" type="button" role="tab" aria-selected="false"
+                            aria-controls="panel-frontend" id="tab-frontend" data-panel="frontend">
+                            <i class="fas fa-palette" aria-hidden="true"></i>
+                            <span>Frontend</span>
+                            <small>the part people touch</small>
+                        </button>
+                        <button class="skill-tab" type="button" role="tab" aria-selected="false" aria-controls="panel-data"
+                            id="tab-data" data-panel="data">
+                            <i class="fas fa-database" aria-hidden="true"></i>
+                            <span>Data</span>
+                            <small>where it all lives</small>
+                        </button>
+                        <button class="skill-tab" type="button" role="tab" aria-selected="false" aria-controls="panel-tools"
+                            id="tab-tools" data-panel="tools">
+                            <i class="fas fa-screwdriver-wrench" aria-hidden="true"></i>
+                            <span>Tooling</span>
+                            <small>the daily drivers</small>
+                        </button>
                     </div>
-                    <div class="social-links">
-                        <a href="https://github.com/yassen2005" class="social-link" target="_blank" title="GitHub"><i
-                                class="fab fa-github"></i></a>
-                        <a href="https://www.linkedin.com/in/yassen-aboelhassan/" class="social-link" target="_blank"
-                            title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-                        <a href="https://wa.me/2001159478308" class="social-link" target="_blank" title="WhatsApp"><i
-                                class="fab fa-whatsapp"></i></a>
-                        <a href="https://facebook.com/" class="social-link" target="_blank" title="Facebook"><i
-                                class="fab fa-facebook-f"></i></a>
+
+                    <div class="skill-panels">
+                        <div class="skill-panel is-active" id="panel-backend" role="tabpanel" aria-labelledby="tab-backend">
+                            <div class="skill-row">
+                                <div class="skill-info"><span class="skill-name">C# / .NET</span><span class="skill-val">85%</span></div>
+                                <div class="skill-bar"><span class="skill-fill" style="--w:85%"></span></div>
+                                <p class="skill-desc">Console apps, APIs, and a growing fondness for LINQ.</p>
+                            </div>
+                            <div class="skill-row">
+                                <div class="skill-info"><span class="skill-name">ASP.NET Core</span><span class="skill-val">82%</span></div>
+                                <div class="skill-bar"><span class="skill-fill" style="--w:82%"></span></div>
+                                <p class="skill-desc">Controllers, middleware, EF Core, JWT auth.</p>
+                            </div>
+                            <div class="skill-row">
+                                <div class="skill-info"><span class="skill-name">Node.js</span><span class="skill-val">80%</span></div>
+                                <div class="skill-bar"><span class="skill-fill" style="--w:80%"></span></div>
+                                <p class="skill-desc">REST services, file uploads, sockets, the usual.</p>
+                            </div>
+                            <div class="skill-row">
+                                <div class="skill-info"><span class="skill-name">Express.js</span><span class="skill-val">80%</span></div>
+                                <div class="skill-bar"><span class="skill-fill" style="--w:80%"></span></div>
+                                <p class="skill-desc">Routing, middleware, validation, error handling.</p>
+                            </div>
+                        </div>
+
+                        <div class="skill-panel" id="panel-frontend" role="tabpanel" aria-labelledby="tab-frontend" hidden>
+                            <div class="skill-row">
+                                <div class="skill-info"><span class="skill-name">HTML5</span><span class="skill-val">90%</span></div>
+                                <div class="skill-bar"><span class="skill-fill" style="--w:90%"></span></div>
+                                <p class="skill-desc">Semantic markup and accessibility basics, not just divs.</p>
+                            </div>
+                            <div class="skill-row">
+                                <div class="skill-info"><span class="skill-name">CSS3</span><span class="skill-val">88%</span></div>
+                                <div class="skill-bar"><span class="skill-fill" style="--w:88%"></span></div>
+                                <p class="skill-desc">Flexbox, grid, custom properties, animation, responsive layouts.</p>
+                            </div>
+                            <div class="skill-row">
+                                <div class="skill-info"><span class="skill-name">JavaScript</span><span class="skill-val">85%</span></div>
+                                <div class="skill-bar"><span class="skill-fill" style="--w:85%"></span></div>
+                                <p class="skill-desc">DOM, fetch, modules, enough async to stay out of trouble.</p>
+                            </div>
+                            <div class="skill-row">
+                                <div class="skill-info"><span class="skill-name">React / Angular</span><span class="skill-val">75%</span></div>
+                                <div class="skill-bar"><span class="skill-fill" style="--w:75%"></span></div>
+                                <p class="skill-desc">Components, hooks, services, routing and guards.</p>
+                            </div>
+                        </div>
+
+                        <div class="skill-panel" id="panel-data" role="tabpanel" aria-labelledby="tab-data" hidden>
+                            <div class="skill-row">
+                                <div class="skill-info"><span class="skill-name">SQL Server</span><span class="skill-val">82%</span></div>
+                                <div class="skill-bar"><span class="skill-fill" style="--w:82%"></span></div>
+                                <p class="skill-desc">Schema design, joins, stored procedures, EF migrations.</p>
+                            </div>
+                            <div class="skill-row">
+                                <div class="skill-info"><span class="skill-name">MongoDB</span><span class="skill-val">75%</span></div>
+                                <div class="skill-bar"><span class="skill-fill" style="--w:75%"></span></div>
+                                <p class="skill-desc">Mongoose models, aggregation, indexes that matter.</p>
+                            </div>
+                            <div class="skill-row">
+                                <div class="skill-info"><span class="skill-name">REST &amp; JSON</span><span class="skill-val">85%</span></div>
+                                <div class="skill-bar"><span class="skill-fill" style="--w:85%"></span></div>
+                                <p class="skill-desc">Sensible endpoints, status codes, validation and docs.</p>
+                            </div>
+                            <div class="skill-row">
+                                <div class="skill-info"><span class="skill-name">Entity Framework</span><span class="skill-val">72%</span></div>
+                                <div class="skill-bar"><span class="skill-fill" style="--w:72%"></span></div>
+                                <p class="skill-desc">Code-first models, relationships, migrations.</p>
+                            </div>
+                        </div>
+
+                        <div class="skill-panel" id="panel-tools" role="tabpanel" aria-labelledby="tab-tools" hidden>
+                            <div class="skill-row">
+                                <div class="skill-info"><span class="skill-name">Git / GitHub</span><span class="skill-val">85%</span></div>
+                                <div class="skill-bar"><span class="skill-fill" style="--w:85%"></span></div>
+                                <p class="skill-desc">Branches, pull requests, sensible commit messages (mostly).</p>
+                            </div>
+                            <div class="skill-row">
+                                <div class="skill-info"><span class="skill-name">VS / VS Code</span><span class="skill-val">88%</span></div>
+                                <div class="skill-bar"><span class="skill-fill" style="--w:88%"></span></div>
+                                <p class="skill-desc">Debuggler first, keyboard-shortcut collector second.</p>
+                            </div>
+                            <div class="skill-row">
+                                <div class="skill-info"><span class="skill-name">Postman</span><span class="skill-val">80%</span></div>
+                                <div class="skill-bar"><span class="skill-fill" style="--w:80%"></span></div>
+                                <p class="skill-desc">Testing endpoints before blaming the front end.</p>
+                            </div>
+                            <div class="skill-row">
+                                <div class="skill-info"><span class="skill-name">Docker</span><span class="skill-val">60%</span></div>
+                                <div class="skill-bar"><span class="skill-fill" style="--w:60%"></span></div>
+                                <p class="skill-desc">Enough to containerise an app. Still reading the docs.</p>
+                            </div>
+                        </div>
+
+                        <div class="skill-foot">
+                            <span class="hand">currently poking at —</span>
+                            <span class="tag tag-muted">Testing</span>
+                            <span class="tag tag-muted">Clean architecture</span>
+                            <span class="tag tag-muted">CI/CD</span>
+                            <span class="tag tag-muted">TypeScript</span>
+                        </div>
                     </div>
                 </div>
-                <form class="contact-form reveal" id="contactForm">
-                    <div class="form-group">
-                        <div class="input-wrapper">
-                            <i class="fas fa-user"></i>
-                            <input type="text" id="name" placeholder="Your Name" required>
-                        </div>
-                    </div>
-                    <div class="form-group">
-                        <div class="input-wrapper">
-                            <i class="fas fa-envelope"></i>
-                            <input type="email" id="email" placeholder="Your Email" required>
-                        </div>
-                    </div>
-                    <div class="form-group">
-                        <div class="input-wrapper">
-                            <i class="fas fa-tag"></i>
-                            <input type="text" id="subject" placeholder="Subject" required>
-                        </div>
-                    </div>
-                    <div class="form-group">
-                        <div class="input-wrapper textarea-wrapper">
-                            <i class="fas fa-comment-dots"></i>
-                            <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
-                        </div>
-                    </div>
-                    <button type="submit" class="btn btn-primary btn-full">
-                        <i class="fas fa-paper-plane"></i> Send Message
-                    </button>
-                </form>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- ====== FOOTER ====== -->
+        <!-- ============ PROJECTS ============ -->
+        <section class="section section-alt" id="projects">
+            <div class="wrap">
+                <div class="section-head">
+                    <span class="sec-index">04</span>
+                    <div class="sec-title-wrap">
+                        <p class="eyebrow">Selected work</p>
+                        <h2 class="sec-title">Things I built,<br>broke, and <em>fixed</em>.</h2>
+                    </div>
+                    <p class="sec-note">A mix of shipped work, university projects and experiments. Every card opens a
+                        longer story — including what I'd do differently.</p>
+                </div>
+
+                <div class="filter-row" role="group" aria-label="Filter projects">
+                    <button class="filter-btn is-active" type="button" data-filter="all">All <span>06</span></button>
+                    <button class="filter-btn" type="button" data-filter="fullstack">Full stack <span>03</span></button>
+                    <button class="filter-btn" type="button" data-filter="frontend">Frontend <span>01</span></button>
+                    <button class="filter-btn" type="button" data-filter="desktop">Desktop <span>02</span></button>
+                </div>
+
+                <div class="project-grid" id="projectGrid">
+                    <article class="project-card project-wide" data-cat="fullstack" data-reveal>
+                        <div class="project-art art-mean">
+                            <span class="art-grid" aria-hidden="true"></span>
+                            <span class="project-status">in progress</span>
+                            <span class="project-glyph"><i class="fas fa-hospital-user" aria-hidden="true"></i></span>
+                            <span class="art-year">2026</span>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-meta"><span class="project-cat">Full stack</span><span
+                                    class="project-dot">·</span><span>MEAN</span></div>
+                            <h3>Patient Portal</h3>
+                            <p>A patient management system with role-based access, a dashboard, and a real REST API.
+                                Built to practise the whole loop: Angular client, Express server, MongoDB, JWT auth.</p>
+                            <div class="tag-row">
+                                <span class="tag">Angular</span><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">MongoDB</span><span class="tag">JWT</span>
+                            </div>
+                            <div class="project-actions">
+                                <button class="project-open" type="button" data-project="patient">Read the story <i
+                                        class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></button>
+                                <a href="https://github.com/yassen2005" class="project-ext" target="_blank"
+                                    rel="noopener" aria-label="Yassen on GitHub"><i class="fab fa-github"
+                                        aria-hidden="true"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-cat="frontend" data-reveal>
+                        <div class="project-art art-wewa">
+                            <span class="art-grid" aria-hidden="true"></span>
+                            <span class="project-status status-live">live</span>
+                            <span class="project-glyph"><i class="fas fa-sign-in-alt" aria-hidden="true"></i></span>
+                            <span class="art-year">2025</span>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-meta"><span class="project-cat">Frontend</span><span
+                                    class="project-dot">·</span><span>UI</span></div>
+                            <h3>Wewa Login Page</h3>
+                            <p>A responsive login and registration screen with a modern look, built with nothing but
+                                HTML, CSS and plain JavaScript.</p>
+                            <div class="tag-row"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JS</span></div>
+                            <div class="project-actions">
+                                <button class="project-open" type="button" data-project="wewa">Read the story <i
+                                        class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></button>
+                                <span class="project-links">
+                                    <a href="https://yassen2005.github.io/wewa_project-login-page-/" class="project-ext"
+                                        target="_blank" rel="noopener" aria-label="Open live Wewa project"><i
+                                            class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                                    <a href="https://github.com/yassen2005/wewa_project-login-page-" class="project-ext"
+                                        target="_blank" rel="noopener" aria-label="Wewa source code"><i
+                                            class="fab fa-github" aria-hidden="true"></i></a>
+                                </span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-cat="desktop" data-reveal>
+                        <div class="project-art art-vacuum">
+                            <span class="art-grid" aria-hidden="true"></span>
+                            <span class="project-glyph"><i class="fas fa-robot" aria-hidden="true"></i></span>
+                            <span class="art-year">2025</span>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-meta"><span class="project-cat">Desktop</span><span
+                                    class="project-dot">·</span><span>Simulation</span></div>
+                            <h3>Vacuum Cleaner Simulation</h3>
+                            <p>A Python simulation of a robot vacuum navigating a room, hunting dirt and managing its
+                                battery — with a visual interface to watch the chaos.</p>
+                            <div class="tag-row"><span class="tag">Python</span><span class="tag">Algorithms</span><span class="tag">GUI</span></div>
+                            <div class="project-actions">
+                                <button class="project-open" type="button" data-project="vacuum">Read the story <i
+                                        class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></button>
+                                <a href="https://github.com/yassen2005/vacuum-cleaner" class="project-ext" target="_blank"
+                                    rel="noopener" aria-label="Vacuum cleaner source code"><i class="fab fa-github"
+                                        aria-hidden="true"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-cat="desktop" data-reveal>
+                        <div class="project-art art-ttt">
+                            <span class="art-grid" aria-hidden="true"></span>
+                            <span class="project-glyph"><i class="fas fa-hashtag" aria-hidden="true"></i></span>
+                            <span class="art-year">2025</span>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-meta"><span class="project-cat">Desktop</span><span
+                                    class="project-dot">·</span><span>AI</span></div>
+                            <h3>Tic Tac Toe AI</h3>
+                            <p>A classic game with an AI opponent and multiple difficulty levels, built around
+                                decision-making logic. Yes, you can play a version of it further down this page.</p>
+                            <div class="tag-row"><span class="tag">Python</span><span class="tag">C++</span><span class="tag">Minimax</span></div>
+                            <div class="project-actions">
+                                <button class="project-open" type="button" data-project="ttt">Read the story <i
+                                        class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></button>
+                                <a href="https://github.com/yassen2005/tic-tac-toe" class="project-ext" target="_blank"
+                                    rel="noopener" aria-label="Tic Tac Toe source code"><i class="fab fa-github"
+                                        aria-hidden="true"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-cat="fullstack" data-reveal>
+                        <div class="project-art art-task">
+                            <span class="art-grid" aria-hidden="true"></span>
+                            <span class="project-status status-concept">concept</span>
+                            <span class="project-glyph"><i class="fas fa-list-check" aria-hidden="true"></i></span>
+                            <span class="art-year">ideas</span>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-meta"><span class="project-cat">Full stack</span><span
+                                    class="project-dot">·</span><span>Concept</span></div>
+                            <h3>Task Management Dashboard</h3>
+                            <p>A real-time collaborative task board with drag-and-drop columns and team analytics.
+                                Currently a design and architecture exercise — the next thing I want to build.</p>
+                            <div class="tag-row"><span class="tag">ASP.NET</span><span class="tag">SignalR</span><span class="tag">React</span></div>
+                            <div class="project-actions">
+                                <button class="project-open" type="button" data-project="task">Read the story <i
+                                        class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></button>
+                                <a href="#contact" class="project-ext" aria-label="Ask about the task dashboard"><i
+                                        class="fas fa-envelope" aria-hidden="true"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-cat="fullstack" data-reveal>
+                        <div class="project-art art-chat">
+                            <span class="art-grid" aria-hidden="true"></span>
+                            <span class="project-status status-concept">concept</span>
+                            <span class="project-glyph"><i class="fas fa-comments" aria-hidden="true"></i></span>
+                            <span class="art-year">ideas</span>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-meta"><span class="project-cat">Full stack</span><span
+                                    class="project-dot">·</span><span>Concept</span></div>
+                            <h3>Chat Application</h3>
+                            <p>A real-time messaging platform with authentication, private channels and file sharing.
+                                A socket-heavy playground I'm sketching out between other projects.</p>
+                            <div class="tag-row"><span class="tag">Node.js</span><span class="tag">Socket.io</span><span class="tag">MongoDB</span></div>
+                            <div class="project-actions">
+                                <button class="project-open" type="button" data-project="chat">Read the story <i
+                                        class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></button>
+                                <a href="#contact" class="project-ext" aria-label="Ask about the chat application"><i
+                                        class="fas fa-envelope" aria-hidden="true"></i></a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ PLAYGROUND ============ -->
+        <section class="section playground" id="playground">
+            <div class="wrap">
+                <div class="section-head">
+                    <span class="sec-index">05</span>
+                    <div class="sec-title-wrap">
+                        <p class="eyebrow">The playground</p>
+                        <h2 class="sec-title">Stick around.<br>There are <em>games</em>.</h2>
+                    </div>
+                    <p class="sec-note">Three small games and a terminal, all built from scratch. No signup, no
+                        tracking, no "download our app". Just a break from scrolling.</p>
+                </div>
+
+                <div class="play-shell" data-reveal>
+                    <div class="play-tabs" role="tablist" aria-label="Playground">
+                        <button class="play-tab is-active" type="button" role="tab" aria-selected="true"
+                            aria-controls="game-bug" id="tab-bug" data-game="bug">
+                            <i class="fas fa-bug" aria-hidden="true"></i> Bug Smash
+                        </button>
+                        <button class="play-tab" type="button" role="tab" aria-selected="false" aria-controls="game-memory"
+                            id="tab-memory" data-game="memory">
+                            <i class="fas fa-clone" aria-hidden="true"></i> Memory
+                        </button>
+                        <button class="play-tab" type="button" role="tab" aria-selected="false" aria-controls="game-ttt"
+                            id="tab-ttt" data-game="ttt">
+                            <i class="fas fa-hashtag" aria-hidden="true"></i> Tic Tac Toe
+                        </button>
+                        <button class="play-tab" type="button" role="tab" aria-selected="false"
+                            aria-controls="game-terminal" id="tab-terminal" data-game="terminal">
+                            <i class="fas fa-terminal" aria-hidden="true"></i> Terminal
+                        </button>
+                    </div>
+
+                    <div class="play-stage">
+                        <!-- BUG SMASH -->
+                        <section class="game-panel is-active" id="game-bug" role="tabpanel" aria-labelledby="tab-bug">
+                            <div class="game-head">
+                                <div class="game-title">
+                                    <span class="game-kicker">01 / reflex</span>
+                                    <h3>Bug Smash</h3>
+                                    <p>Squash every bug that crawls out. You have 30 seconds. They get faster.</p>
+                                </div>
+                                <div class="game-stats">
+                                    <div class="gstat"><span id="bugScore">0</span><small>score</small></div>
+                                    <div class="gstat"><span id="bugTimer">30</span><small>sec</small></div>
+                                    <div class="gstat"><span id="bugBest">0</span><small>best</small></div>
+                                </div>
+                            </div>
+                            <div class="bug-grid" id="bugGrid" aria-label="Bug smashing board"></div>
+                            <div class="game-foot">
+                                <button class="btn btn-accent" id="bugStart" type="button">Start smashing</button>
+                                <p class="game-tip"><span class="hand">psst —</span> they get faster. Like production
+                                    bugs.</p>
+                            </div>
+                        </section>
+
+                        <!-- MEMORY -->
+                        <section class="game-panel" id="game-memory" role="tabpanel" aria-labelledby="tab-memory" hidden>
+                            <div class="game-head">
+                                <div class="game-title">
+                                    <span class="game-kicker">02 / memory</span>
+                                    <h3>Match the stack</h3>
+                                    <p>Six pairs of tools I actually use. Flip two, remember, repeat.</p>
+                                </div>
+                                <div class="game-stats">
+                                    <div class="gstat"><span id="memMoves">0</span><small>moves</small></div>
+                                    <div class="gstat"><span id="memPairs">0/6</span><small>pairs</small></div>
+                                    <div class="gstat"><span id="memBest">—</span><small>best</small></div>
+                                </div>
+                            </div>
+                            <div class="memory-grid" id="memoryGrid" aria-label="Memory card game"></div>
+                            <div class="game-foot">
+                                <button class="btn btn-accent" id="memReset" type="button">Shuffle again</button>
+                                <p class="game-tip" id="memMsg">Find all six pairs in as few moves as possible.</p>
+                            </div>
+                        </section>
+
+                        <!-- TIC TAC TOE -->
+                        <section class="game-panel" id="game-ttt" role="tabpanel" aria-labelledby="tab-ttt" hidden>
+                            <div class="game-head">
+                                <div class="game-title">
+                                    <span class="game-kicker">03 / logic</span>
+                                    <h3>Tic Tac Toe</h3>
+                                    <p>You're X. The computer is O. "Sharp" uses minimax — good luck.</p>
+                                </div>
+                                <div class="game-stats">
+                                    <div class="gstat"><span id="tttWins">0</span><small>wins</small></div>
+                                    <div class="gstat"><span id="tttDraws">0</span><small>draws</small></div>
+                                    <div class="gstat"><span id="tttLosses">0</span><small>losses</small></div>
+                                </div>
+                            </div>
+                            <div class="ttt-wrap">
+                                <div class="ttt-board" id="tttBoard" aria-label="Tic tac toe board"></div>
+                                <div class="ttt-side">
+                                    <p class="ttt-status" id="tttStatus" aria-live="polite">Your move — you're X.</p>
+                                    <div class="seg-control" id="tttMode" role="group" aria-label="AI difficulty">
+                                        <button type="button" class="is-active" data-mode="sharp">Sharp</button>
+                                        <button type="button" data-mode="chill">Chill</button>
+                                    </div>
+                                    <button class="btn btn-ghost" id="tttReset" type="button">Reset board</button>
+                                    <p class="game-tip">Sharp is unbeatable. Chill is not. Pick your battles.</p>
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- TERMINAL -->
+                        <section class="game-panel" id="game-terminal" role="tabpanel" aria-labelledby="tab-terminal"
+                            hidden>
+                            <div class="term" id="term">
+                                <div class="term-bar">
+                                    <span class="term-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                                    <span class="term-title">yassen@portfolio — zsh</span>
+                                    <span class="term-badge">interactive</span>
+                                </div>
+                                <div class="term-body" id="termBody" aria-live="polite">
+                                    <p class="term-line"><span class="t-muted">Last login: some ungodly hour on
+                                            tty1</span></p>
+                                    <p class="term-line">Type <span class="t-cmd">help</span> to see what I can
+                                        do. Or just type <span class="t-cmd">whoami</span>.</p>
+                                </div>
+                                <form class="term-input-row" id="termForm" autocomplete="off">
+                                    <span class="t-prompt" aria-hidden="true">➜ ~</span>
+                                    <input id="termInput" type="text" autocomplete="off" spellcheck="false"
+                                        aria-label="Terminal input" placeholder="try: whoami">
+                                </form>
+                            </div>
+                        </section>
+                    </div>
+                </div>
+
+                <p class="play-note hand" data-reveal>built these instead of sleeping. worth it.</p>
+            </div>
+        </section>
+
+        <!-- ============ JOURNEY ============ -->
+        <section class="section section-alt" id="journey">
+            <div class="wrap">
+                <div class="section-head">
+                    <span class="sec-index">06</span>
+                    <div class="sec-title-wrap">
+                        <p class="eyebrow">The path so far</p>
+                        <h2 class="sec-title">Short career.<br>Long <em>receipts</em>.</h2>
+                    </div>
+                    <p class="sec-note">No fake job titles. This is the honest version: what I learned, when it
+                        clicked, and what I'm doing next.</p>
+                </div>
+
+                <div class="timeline">
+                    <article class="tl-item" data-reveal>
+                        <div class="tl-year">2022</div>
+                        <div class="tl-card">
+                            <span class="tl-tag">The hook</span>
+                            <h3>First lines of code</h3>
+                            <p>Started with C++ at university and discovered the specific joy of fixing a bug that has
+                                been staring at me for two hours. Learned the basics: loops, functions, pointers, and
+                                humility.</p>
+                        </div>
+                    </article>
+                    <article class="tl-item" data-reveal>
+                        <div class="tl-year">2024</div>
+                        <div class="tl-card">
+                            <span class="tl-tag">The turn</span>
+                            <h3>Went full-stack</h3>
+                            <p>Picked up JavaScript, Node.js, Express and MongoDB. Built my first complete web app,
+                                the Wewa login page, and learned that CSS is a lifestyle, not a language.</p>
+                        </div>
+                    </article>
+                    <article class="tl-item" data-reveal>
+                        <div class="tl-year">2025</div>
+                        <div class="tl-card">
+                            <span class="tl-tag">The depth</span>
+                            <h3>Into the .NET world</h3>
+                            <p>C#, ASP.NET Core, SQL Server and Entity Framework. Started caring about architecture,
+                                auth, and the difference between "it works" and "it's correct".</p>
+                        </div>
+                    </article>
+                    <article class="tl-item tl-now" data-reveal>
+                        <div class="tl-year">Now</div>
+                        <div class="tl-card">
+                            <span class="tl-tag"><span class="live-dot" aria-hidden="true"></span> Open to work</span>
+                            <h3>Looking for the next team</h3>
+                            <p>Building a MEAN patient portal, sharpening testing and clean architecture, and looking
+                                for a junior full-stack role where I can learn from people who've shipped more than
+                                me.</p>
+                            <a href="#contact" class="text-link">let's talk <i class="fas fa-arrow-right"
+                                    aria-hidden="true"></i></a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ CONTACT ============ -->
+        <section class="section contact" id="contact">
+            <div class="wrap">
+                <div class="contact-shell">
+                    <div class="contact-copy" data-reveal>
+                        <p class="eyebrow">07 — Contact</p>
+                        <h2 class="contact-title">Got an idea?<br><em>Let's make it real.</em></h2>
+                        <p class="contact-lede">
+                            I'm open to junior full-stack roles, freelance work and interesting side quests. If you
+                            have a project, a question, or just want to argue about tabs versus spaces — my inbox is
+                            open.
+                        </p>
+
+                        <button class="email-line" id="copyEmail2" type="button"
+                            data-email="yassenshazly253@gmail.com">
+                            <span>yassenshazly253@gmail.com</span>
+                            <i class="far fa-copy" aria-hidden="true"></i>
+                        </button>
+
+                        <div class="contact-socials">
+                            <a href="https://github.com/yassen2005" class="social-pill" target="_blank" rel="noopener">
+                                <i class="fab fa-github" aria-hidden="true"></i> GitHub
+                            </a>
+                            <a href="https://www.linkedin.com/in/yassen-aboelhassan/" class="social-pill"
+                                target="_blank" rel="noopener">
+                                <i class="fab fa-linkedin-in" aria-hidden="true"></i> LinkedIn
+                            </a>
+                            <a href="https://wa.me/2001159478308" class="social-pill" target="_blank" rel="noopener">
+                                <i class="fab fa-whatsapp" aria-hidden="true"></i> WhatsApp
+                            </a>
+                        </div>
+
+                        <div class="contact-meta">
+                            <p><i class="fas fa-location-dot" aria-hidden="true"></i> Egypt</p>
+                            <p><i class="fas fa-clock" aria-hidden="true"></i> Local time — <b id="clock">--:--</b></p>
+                        </div>
+
+                        <p class="hand contact-note">I reply faster than most APIs.</p>
+                    </div>
+
+                    <form class="contact-form" id="contactForm" data-reveal novalidate>
+                        <div class="form-head">
+                            <span class="card-label">Send a message</span>
+                            <span class="form-status" id="formStatus" aria-live="polite"></span>
+                        </div>
+
+                        <div class="field-row">
+                            <div class="field">
+                                <label for="name">Your name</label>
+                                <input type="text" id="name" name="name" placeholder="Ada Lovelace" required>
+                            </div>
+                            <div class="field">
+                                <label for="email">Your email</label>
+                                <input type="email" id="email" name="email" placeholder="ada@example.com" required>
+                            </div>
+                        </div>
+
+                        <div class="field">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" placeholder="Let's build something" required>
+                        </div>
+
+                        <div class="field">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Tell me what you're working on…"
+                                required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-accent btn-full" id="submitBtn">
+                            Send it <i class="fas fa-paper-plane" aria-hidden="true"></i>
+                        </button>
+                        <p class="form-note">
+                            This opens your email app with everything filled in. No server, no tracking, no
+                            "message sent" lie.
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ============ FOOTER ============ -->
     <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <a href="#hero" class="footer-logo">
-                    <span class="logo-bracket">&lt;</span>YS<span class="logo-bracket"> /&gt;</span>
+        <div class="wrap">
+            <div class="footer-top">
+                <a href="#top" class="footer-brand" aria-label="Back to top">
+                    Yassen<span class="footer-period">.</span>
                 </a>
-                <p class="footer-text">Crafting digital experiences with passion and precision.</p>
-                <div class="footer-social">
-                    <a href="https://github.com/yassen2005" target="_blank"><i class="fab fa-github"></i></a>
-                    <a href="https://www.linkedin.com/in/yassen-aboelhassan/" target="_blank"><i
-                            class="fab fa-linkedin-in"></i></a>
-                    <a href="https://wa.me/2001159478308" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                <div class="footer-nav">
+                    <a href="#about">About</a>
+                    <a href="#projects">Work</a>
+                    <a href="#playground">Playground</a>
+                    <a href="#contact">Contact</a>
                 </div>
-                <p class="footer-copyright">&copy; 2026 Yassen Aboelhassan. All rights reserved.</p>
+                <button class="back-top" id="backTop" type="button" aria-label="Back to top">
+                    <i class="fas fa-arrow-up" aria-hidden="true"></i>
+                </button>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; <span id="year">2026</span> Yassen Aboelhassan. Built by hand, not a template.</p>
+                <p class="footer-secret hand">psst — try the konami code ↑↑↓↓←→←→BA</p>
             </div>
         </div>
     </footer>
+
+    <!-- ============ PROJECT MODAL ============ -->
+    <div class="modal" id="projectModal" aria-hidden="true">
+        <div class="modal-backdrop" data-close-modal></div>
+        <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+            <button class="modal-close" type="button" data-close-modal aria-label="Close project details">
+                <i class="fas fa-xmark" aria-hidden="true"></i>
+            </button>
+            <div class="modal-head">
+                <span class="modal-eyebrow" id="modalCat">Project</span>
+                <h3 id="modalTitle">Project title</h3>
+            </div>
+            <p class="modal-desc" id="modalDesc"></p>
+            <ul class="modal-points" id="modalPoints"></ul>
+            <div class="tag-row" id="modalTags"></div>
+            <div class="modal-links" id="modalLinks"></div>
+        </div>
+    </div>
+
+    <!-- ============ COMMAND PALETTE ============ -->
+    <div class="palette" id="palette" aria-hidden="true">
+        <div class="palette-backdrop" data-close-palette></div>
+        <div class="palette-box" role="dialog" aria-modal="true" aria-label="Command palette">
+            <div class="palette-search">
+                <i class="fas fa-magnifying-glass" aria-hidden="true"></i>
+                <input type="text" id="paletteInput" placeholder="Where to? Try 'projects' or 'theme'…"
+                    autocomplete="off" spellcheck="false" aria-label="Search commands">
+                <kbd>esc</kbd>
+            </div>
+            <ul class="palette-list" id="paletteList" role="listbox" aria-label="Commands"></ul>
+            <div class="palette-foot">
+                <span><kbd>↑</kbd><kbd>↓</kbd> move</span>
+                <span><kbd>↵</kbd> run</span>
+                <span><kbd>esc</kbd> close</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============ TOAST + CONFETTI ============ -->
+    <div class="toast" id="toast" role="status" aria-live="polite">
+        <i class="fas fa-check" aria-hidden="true"></i>
+        <span id="toastText">Copied!</span>
+    </div>
+    <div class="confetti-field" id="confettiField" aria-hidden="true"></div>
 
     <script src="script.js"></script>
 </body>
