@@ -1,5 +1,5 @@
 /* ============================================================
-   GitHub integration
+   GitHub integration for the Cursed Forge
    - pulls every public repository from the profile
    - caches for 15 minutes to stay kind to the anonymous API limit
    - falls back to the curated index when the network says no
@@ -7,8 +7,8 @@
 
 import { projects as curatedProjects, createProjectFromRepo } from './data.js';
 
-const API_URL = 'https://api.github.com/users/yassen2005/repos?per_page=100&sort=updated';
-const CACHE_KEY = 'ys-atlas-github-v3';
+const API_URL = 'https://api.github.com/users/yassen2005/repos?per_page=100&type=owner&sort=updated';
+const CACHE_KEY = 'limitless-coast-github-v1';
 const CACHE_TTL = 15 * 60 * 1000;
 
 function readCache() {

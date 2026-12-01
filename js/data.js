@@ -1,7 +1,7 @@
 /* ============================================================
-   SIGNAL ATLAS — curated identity layer
-   GitHub gives us the hard facts (language, dates, stars).
-   This file gives every node its story, palette and emblem.
+   LIMITLESS COAST — curated identity layer
+   GitHub supplies hard facts. This file supplies the island lore,
+   accents, emblems and honest notes for every known repository.
    ============================================================ */
 
 export const profile = {
@@ -42,19 +42,19 @@ export const statuses = {
     repo: { label: 'Repository' }
 };
 
-/* Order here is the curated order of the atlas. */
+/* Curated stroll order through the Forge. */
 export const projects = [
     {
         repo: 'library_system',
         slug: 'library-system',
         title: 'Library Management System',
-        tagline: 'A desktop lending desk with a real database behind it.',
+        tagline: 'A lending desk with a real database behind it.',
         category: 'systems',
         status: 'shipped',
         year: '2026',
         emblem: 'book',
-        accent: '#9b8cff',
-        accentSoft: '#d7d0ff',
+        accent: '#8fd3c4',
+        accentSoft: '#d8f2ea',
         stack: ['Java 8', 'Swing', 'SQL Server', 'JDBC', 'JUnit', 'Ant'],
         summary: 'A Java Swing application for running a small library — accounts, books, lending and returns, backed by SQL Server.',
         story: [
@@ -63,7 +63,7 @@ export const projects = [
         ],
         highlights: [
             'Login and registration with validation and clear error dialogs.',
-            'Create, search, update and delete books; borrow and return actions flip availability.',
+            'Create, search, update and delete books; borrow and return flips availability.',
             'A statistics view for highest price, lowest price and total stock.',
             'JUnit tests, an Ant build, and a schema / seed / least-privilege SQL setup.'
         ],
@@ -74,13 +74,13 @@ export const projects = [
         repo: 'network_intrusion_detection',
         slug: 'sentinel-x1',
         title: 'Sentinel X-1',
-        tagline: 'Intrusion detection on CICIDS2017, built to survive imbalance.',
+        tagline: 'Intrusion detection built to survive imbalance.',
         category: 'ai',
         status: 'study',
         year: '2026',
         emblem: 'shield',
-        accent: '#6fd6ff',
-        accentSoft: '#c4f0ff',
+        accent: '#7fc7ec',
+        accentSoft: '#d4ecfb',
         stack: ['Python', 'LightGBM', 'scikit-learn', 'PCA', 'SMOTE', 'Flask'],
         summary: 'A machine-learning intrusion-detection study on CICIDS2017, with a Flask prediction API and a browser GUI.',
         story: [
@@ -89,7 +89,7 @@ export const projects = [
         ],
         highlights: [
             'Leakage-aware split with RUS + SMOTE applied to training data only.',
-            'PCA and SelectKBest used to test dimensionality reduction against full features.',
+            'PCA and SelectKBest tested against the full feature set.',
             'LightGBM and Random Forest compared with precision, recall and per-class F1.',
             'Flask prediction API, HTML GUI, report, deck and eight evaluation figures.'
         ],
@@ -105,8 +105,8 @@ export const projects = [
         status: 'study',
         year: '2026',
         emblem: 'envelope',
-        accent: '#ff9f7d',
-        accentSoft: '#ffd6c7',
+        accent: '#ff9d7a',
+        accentSoft: '#ffdacd',
         stack: ['Python', 'scikit-learn', 'XGBoost', 'TF-IDF', 'pandas', 'Jupyter'],
         summary: 'An NLP classifier that separates spam, ham and smishing messages using TF-IDF plus engineered security features.',
         story: [
@@ -126,13 +126,13 @@ export const projects = [
         repo: 'global_cancer_patient',
         slug: 'cancer-data',
         title: 'Global Cancer Patient Analysis',
-        tagline: 'Ten years of cancer data, run through a regression lens.',
+        tagline: 'Ten years of patient data through a regression lens.',
         category: 'ai',
         status: 'study',
         year: '2026',
         emblem: 'cell',
-        accent: '#ffbe6b',
-        accentSoft: '#ffe6b8',
+        accent: '#ffc874',
+        accentSoft: '#ffe7bd',
         stack: ['Python', 'pandas', 'scikit-learn', 'seaborn', 'Jupyter'],
         summary: 'An exploratory machine-learning study over a 2015–2024 global cancer patient dataset.',
         story: [
@@ -157,8 +157,8 @@ export const projects = [
         status: 'prototype',
         year: '2026',
         emblem: 'dumbbell',
-        accent: '#ff8ab8',
-        accentSoft: '#ffd0e2',
+        accent: '#e9a0a0',
+        accentSoft: '#f8d6d6',
         stack: ['HTML5', 'CSS3', 'JavaScript'],
         summary: 'A front-end prototype pairing a gym landing page with a medications storefront interface.',
         story: [
@@ -183,8 +183,8 @@ export const projects = [
         status: 'prototype',
         year: '2026',
         emblem: 'cart',
-        accent: '#a5e87a',
-        accentSoft: '#d9ffc2',
+        accent: '#a8d08d',
+        accentSoft: '#dcefc9',
         stack: ['ASP.NET Core', 'C#', '.NET 9', 'EF Core', 'JWT', 'MailKit'],
         summary: 'A layered e-commerce marketplace solution with separate API, business-logic and data-access projects.',
         story: [
@@ -202,29 +202,30 @@ export const projects = [
     },
     {
         repo: 'portfolio',
-        slug: 'signal-atlas',
-        title: 'This Portfolio',
-        tagline: 'A neural atlas, hand-built and API-fed.',
+        slug: 'limitless-coast',
+        title: 'Limitless Coast',
+        tagline: 'This island — canvas, coastline and all.',
         category: 'web',
         status: 'live',
         year: '2026',
         emblem: 'browser',
-        accent: '#b78bff',
-        accentSoft: '#e4d6ff',
+        accent: '#83e5d4',
+        accentSoft: '#d6f4ee',
         stack: ['HTML5', 'CSS3', 'JavaScript', 'Canvas', 'GitHub API', 'GitHub Pages'],
-        summary: 'The site you are reading: a violet signal atlas that maps public repositories and opens each one as a dossier.',
+        summary: 'The island you are exploring: an interactive map that turns four landmarks into a portfolio you can walk through.',
         story: [
-            'The site you are reading — a violet “signal atlas” that pulls my public repositories from the GitHub API, plots them as nodes, and opens each one as a full dossier. It is intentionally framework-free: plain HTML, CSS and ES modules, served straight from GitHub Pages.',
-            'Everything is progressive: curated context keeps the index useful if the API is rate-limited, hash routing makes every dossier shareable without a server, and reduced-motion preferences switch off the canvas and page animations.'
+            'The site under your feet: a hand-drawn island rendered on HTML5 canvas, with Gojo Satoru as the guide. Landmarks, paths and keyboard controls turn a set of portfolio sections into somewhere you can actually move through.',
+            'It is deliberately framework-free — plain HTML, modular CSS and native ES modules served straight from GitHub Pages. A live GitHub API sync fills the Forge with every public repository; a curated fallback keeps the island complete when the network is not.',
+            'The whole world recolours between a moonlit night coast and a sunlit one. That is not an inversion filter: the sky, sea, terrain, buildings, character contrast, particles and interface surfaces each have their own palette and transition into place.'
         ],
         highlights: [
-            'Live GitHub repository sync with a curated offline fallback.',
-            'Hash-routed project dossiers with deep links and keyboard support.',
-            'Canvas neural map, command palette and per-project visual identities.',
-            'No build step, no framework, deployed on GitHub Pages.'
+            'Illustrated canvas island with four interactive landmarks.',
+            'Click-to-walk, WASD / arrow movement and a teleport dash with afterimages.',
+            'Live GitHub sync with a curated offline fallback and shareable hash routes.',
+            'Two hand-tuned lighting moods, no build step, no framework.'
         ],
         demo: profile.site,
-        note: 'You are here. The source is public.'
+        note: 'You are standing on it. The source is public.'
     },
     {
         repo: 'Tic-Tac-Toe-Game',
@@ -235,8 +236,8 @@ export const projects = [
         status: 'playable',
         year: '2026',
         emblem: 'grid',
-        accent: '#78f0c4',
-        accentSoft: '#c7ffea',
+        accent: '#ffd08a',
+        accentSoft: '#ffeccb',
         stack: ['Python', 'Tkinter', 'Minimax', 'Game logic'],
         summary: 'A Tkinter Tic-Tac-Toe game with easy, medium and hard AI modes — hard runs minimax.',
         story: [
@@ -246,7 +247,7 @@ export const projects = [
         highlights: [
             'Minimax search for the unbeatable hard mode.',
             'Easy and medium modes with deliberately imperfect heuristics.',
-            'Tkinter GUI with score-free, replay-friendly game flow.',
+            'Tkinter GUI with replay-friendly game flow.',
             'A live web version of the minimax opponent is embedded below.'
         ],
         demo: '#lab',
@@ -262,19 +263,19 @@ export const projects = [
         status: 'empty',
         year: '2026',
         emblem: 'key',
-        accent: '#ffd166',
-        accentSoft: '#ffefbd',
+        accent: '#b9c9c0',
+        accentSoft: '#e1ebe6',
         stack: ['HTML5', 'CSS3', 'JavaScript'],
         summary: 'A login and registration concept for a team project — currently an empty repository.',
         story: [
             'A login and registration concept for a team product, intended as a responsive, high-performance entry point. The repository is currently empty: the idea exists, the code does not.',
-            'It stays in the atlas because this is an honest index, not a highlight reel. Not everything ships, and a portfolio that pretends otherwise is less useful to the person reading it.'
+            'It stays on the island because this is an honest index, not a highlight reel. Not everything ships, and a portfolio that pretends otherwise is less useful to the person reading it.'
         ],
         highlights: [
             'Responsive two-panel authentication concept.',
             'Designed as the entry point for a larger team project.',
             'No source and no live demo — the repository is empty.',
-            'Kept visible as part of an honest public index.'
+            'Kept visible as part of a complete public index.'
         ],
         demo: '',
         note: 'Empty repository — listed for completeness, not as a shipped build.'
@@ -288,8 +289,8 @@ export const projects = [
         status: 'experiment',
         year: '2025',
         emblem: 'robot',
-        accent: '#6ee7ff',
-        accentSoft: '#c8f7ff',
+        accent: '#86d7e8',
+        accentSoft: '#d5f0f7',
         stack: ['Python', 'Pygame', 'Simulation', 'Algorithms'],
         summary: 'A Python robot-vacuum simulation where battery capacity and room size drive the cleaning route.',
         story: [
@@ -314,19 +315,19 @@ export const projects = [
         status: 'profile',
         year: '2023',
         emblem: 'id',
-        accent: '#c7a9ff',
-        accentSoft: '#eee2ff',
+        accent: '#d8bd91',
+        accentSoft: '#efe1c8',
         stack: ['Markdown'],
         summary: 'The special profile repository behind github.com/yassen2005.',
         story: [
             'The special GitHub profile repository — the README that greets anyone landing on github.com/yassen2005. It is a small piece of infrastructure rather than a product.',
-            'It stays in the atlas because it is part of the public footprint: the first thing a recruiter or collaborator sees before opening any of the projects above.'
+            'It stays on the island because it is part of the public footprint: the first thing a recruiter or collaborator sees before opening any of the projects above.'
         ],
         highlights: [
             'Profile README rendered on the GitHub account page.',
             'A short introduction and a pointer to the rest of the work.',
             'Markdown only — no build or deployment.',
-            'The front door to every other node in this atlas.'
+            'The front door to every other project here.'
         ],
         demo: '',
         note: 'Profile repository, best viewed on GitHub.'
@@ -340,19 +341,19 @@ export const projects = [
         status: 'empty',
         year: '2023',
         emblem: 'archive',
-        accent: '#b0a4c8',
-        accentSoft: '#e4dff0',
+        accent: '#aebfbc',
+        accentSoft: '#dfe9e7',
         stack: ['Markdown'],
         summary: 'The first repository on the account: a README that says “heelo my family”.',
         story: [
             'An early repository with a README that simply says “heelo my family”. It is the oldest public artefact on the account, created in December 2023.',
-            'It stays in the index because deleting history is cheating — and because it is a nice reminder of where this started.'
+            'It stays in the index because deleting history is cheating — and because it is a nice reminder of where this island started.'
         ],
         highlights: [
             'Created in December 2023 — the first public repo.',
             'One README, no code, no build.',
             'A timestamp of the beginning.',
-            'Included because the atlas is complete, not curated for polish.'
+            'Included because the index is complete, not curated for polish.'
         ],
         demo: '',
         note: 'README-only repository.'
@@ -361,11 +362,11 @@ export const projects = [
 
 /* Extra palette for repositories that appear later and are not curated yet. */
 export const fallbackAccents = [
-    ['#9b8cff', '#d7d0ff'],
-    ['#6fd6ff', '#c4f0ff'],
-    ['#ff9f7d', '#ffd6c7'],
-    ['#78f0c4', '#c7ffea'],
-    ['#ff8ab8', '#ffd0e2']
+    ['#8fd3c4', '#d8f2ea'],
+    ['#7fc7ec', '#d4ecfb'],
+    ['#ff9d7a', '#ffdacd'],
+    ['#ffc874', '#ffe7bd'],
+    ['#a8d08d', '#dcefc9']
 ];
 
 export function createProjectFromRepo(repo, index = 0) {
@@ -374,14 +375,14 @@ export function createProjectFromRepo(repo, index = 0) {
         .toLowerCase()
         .replace(/[^a-z0-9]+/g, '-')
         .replace(/^-+|-+$/g, '') || 'node-' + index;
-    const title = name.replace(/[-_]+/g, ' ').replace(/\s+/g, ' ').trim() || 'Untitled node';
+    const title = name.replace(/[-_]+/g, ' ').replace(/\s+/g, ' ').trim() || 'Untitled landmark';
     const palette = fallbackAccents[index % fallbackAccents.length];
 
     return {
         repo: name,
         slug,
         title,
-        tagline: repo.description || 'A public repository on the atlas.',
+        tagline: repo.description || 'A public repository on the island.',
         category: 'archive',
         status: 'repo',
         year: repo.created_at ? String(new Date(repo.created_at).getFullYear()) : '—',
@@ -392,14 +393,58 @@ export function createProjectFromRepo(repo, index = 0) {
         summary: repo.description || 'A public repository pulled live from the GitHub API.',
         story: [
             repo.description || 'This repository was pulled live from the GitHub API and has no curated story yet.',
-            'It appears here automatically so the atlas always reflects the full public account, not just the projects that were hand-picked.'
+            'It appears in the Forge automatically so the island always reflects the full public account, not just the projects that were hand-picked.'
         ],
         highlights: [
             repo.language ? 'Primary language: ' + repo.language + '.' : 'Language not detected.',
             'Pulled live from github.com/yassen2005.',
             'No curated notes yet — open the repository for the source.'
         ],
-        demo: '',
-        note: 'Auto-generated node from the live GitHub index.'
+        demo: repo.homepage && /^https?:\/\//i.test(repo.homepage) ? repo.homepage : '',
+        note: 'Auto-generated entry from the live GitHub index.'
     };
 }
+
+/* Six Eyes Archive content. */
+export const skillGroups = [
+    {
+        id: 'web',
+        label: '01 / SURFACE',
+        title: 'Front end & interfaces',
+        description: 'Layouts that hold up on a phone, interactions that explain themselves, and motion with a reason.',
+        chips: ['HTML5', 'CSS3', 'JavaScript', 'Responsive layout', 'Canvas', 'UI patterns'],
+        repos: ['portfolio', 'Gym_website', 'wewa_project-login-page-']
+    },
+    {
+        id: 'backend',
+        label: '02 / STRUCTURE',
+        title: 'Backend & data',
+        description: 'Layered services, clear dependency direction, and databases that are treated as part of the design.',
+        chips: ['Node.js', 'Express', 'ASP.NET Core', 'C#', 'EF Core', 'Java', 'SQL Server', 'JDBC'],
+        repos: ['E-commerse-Project-', 'library_system']
+    },
+    {
+        id: 'data',
+        label: '03 / PATTERN',
+        title: 'Machine learning & data',
+        description: 'From messy notebooks to honest evaluation: cleaning, feature engineering, comparison and explanation.',
+        chips: ['Python', 'pandas', 'scikit-learn', 'XGBoost', 'LightGBM', 'TF-IDF', 'SMOTE', 'PCA', 'Jupyter'],
+        repos: ['global_cancer_patient', 'NLP_spam_detector', 'network_intrusion_detection']
+    },
+    {
+        id: 'tools',
+        label: '04 / KIT',
+        title: 'Tools & experiments',
+        description: 'Small systems that make an idea tangible — games, simulations and the tooling around them.',
+        chips: ['Git', 'GitHub', 'VS Code', 'Tkinter', 'Pygame', 'Flask', 'JUnit', 'Ant', 'GitHub Pages'],
+        repos: ['Tic-Tac-Toe-Game', 'vacum-cleaner-gui']
+    }
+];
+
+export const milestones = [
+    { year: '2023', title: 'First signal', text: 'The account opens with two small repositories — “heelo my family” and the profile README. Everything else grows from here.', repo: 'yassen' },
+    { year: '2025', title: 'Behaviour on a grid', text: 'A Pygame vacuum simulation explores battery-aware routes: simple rules producing something that looks like a plan.', repo: 'vacum-cleaner-gui' },
+    { year: '2026 / 01', title: 'Data becomes a discipline', text: 'Cancer trends, spam and smishing, and network intrusion studies push from notebooks into evaluation, APIs and reports.', repo: 'global_cancer_patient' },
+    { year: '2026 / 02', title: 'Full-stack structure', text: 'A layered .NET marketplace and a Java/SQL library system focus on boundaries, persistence and clean CRUD workflows.', repo: 'library_system' },
+    { year: '2026 / 03', title: 'The island', text: 'All twelve repositories are gathered into a walkable canvas world with live GitHub sync and two lighting moods.', repo: 'portfolio' }
+];

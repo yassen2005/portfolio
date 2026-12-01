@@ -1,66 +1,120 @@
 /* ============================================================
-   DESIGN TOKENS
+   LIMITLESS COAST — design tokens
+   Two real moods: a moonlit teal island and a sunlit coastal one.
+   No inverted palette, no violet template.
    ============================================================ */
 
+:root,
+:root[data-theme='dark'] {
+    color-scheme: dark;
+
+    --bg: #06131a;
+    --bg-deep: #030b10;
+    --bg-2: #0a1f28;
+    --surface: rgba(10, 31, 39, .86);
+    --surface-soft: rgba(15, 43, 51, .7);
+    --surface-solid: #0d2730;
+    --surface-raised: #12313a;
+    --line: rgba(153, 225, 214, .17);
+    --line-strong: rgba(153, 225, 214, .36);
+
+    --ink: #e9f5f0;
+    --ink-soft: #aac7c1;
+    --ink-faint: #6f958f;
+    --ink-invert: #05161b;
+
+    --accent: #83e5d4;
+    --accent-deep: #2ba79b;
+    --accent-warm: #ffc874;
+    --accent-coral: #ff9175;
+    --accent-blue: #7fc7ec;
+
+    --sea-top: #0a2b37;
+    --sea-bottom: #04141c;
+    --sky-top: #040d15;
+    --sky-bottom: #123441;
+    --sand: #c9a877;
+    --grass: #1b4b42;
+
+    --shadow: 0 28px 90px rgba(0, 0, 0, .54);
+    --shadow-soft: 0 12px 36px rgba(0, 0, 0, .32);
+    --glow: 0 0 44px rgba(131, 229, 212, .14);
+    --grid-line: rgba(131, 229, 212, .055);
+    --noise-opacity: .18;
+}
+
+:root[data-theme='light'] {
+    color-scheme: light;
+
+    --bg: #f2ecdd;
+    --bg-deep: #e6dcc7;
+    --bg-2: #fbf7ec;
+    --surface: rgba(255, 252, 244, .9);
+    --surface-soft: rgba(246, 239, 224, .78);
+    --surface-solid: #fffdf7;
+    --surface-raised: #f5eedf;
+    --line: rgba(31, 79, 76, .18);
+    --line-strong: rgba(31, 79, 76, .36);
+
+    --ink: #102b2e;
+    --ink-soft: #3f6665;
+    --ink-faint: #6d8a86;
+    --ink-invert: #f7f3e9;
+
+    --accent: #0d7d76;
+    --accent-deep: #075e59;
+    --accent-warm: #b9682d;
+    --accent-coral: #c0553d;
+    --accent-blue: #287aa0;
+
+    --sea-top: #58b3bd;
+    --sea-bottom: #1c7389;
+    --sky-top: #8fd0e0;
+    --sky-bottom: #f7dcae;
+    --sand: #edcf99;
+    --grass: #5c9c69;
+
+    --shadow: 0 28px 80px rgba(54, 65, 48, .22);
+    --shadow-soft: 0 14px 36px rgba(54, 65, 48, .14);
+    --glow: 0 0 44px rgba(184, 119, 50, .12);
+    --grid-line: rgba(17, 82, 78, .07);
+    --noise-opacity: .11;
+}
+
 :root {
-    /* surfaces */
-    --bg: #06040e;
-    --bg-deep: #030208;
-    --surface: #0b0818;
-    --surface-2: #0f0b20;
-    --surface-3: #15102a;
-    --surface-raised: #17112e;
+    --font-display: 'Instrument Serif', Georgia, 'Times New Roman', serif;
+    --font-ui: 'Space Grotesk', 'Segoe UI', Arial, sans-serif;
+    --font-mono: 'JetBrains Mono', 'Consolas', monospace;
 
-    /* lines */
-    --line: rgba(181, 160, 255, 0.11);
-    --line-strong: rgba(181, 160, 255, 0.22);
-    --line-bright: rgba(196, 167, 255, 0.38);
+    --step--2: clamp(.66rem, .62rem + .16vw, .74rem);
+    --step--1: clamp(.78rem, .74rem + .18vw, .87rem);
+    --step-0: clamp(.93rem, .89rem + .22vw, 1.02rem);
+    --step-1: clamp(1.1rem, 1rem + .45vw, 1.32rem);
+    --step-2: clamp(1.45rem, 1.2rem + 1vw, 2rem);
+    --step-3: clamp(2.1rem, 1.55rem + 2.4vw, 3.4rem);
+    --step-4: clamp(3.2rem, 2rem + 5vw, 6rem);
 
-    /* ink */
-    --text: #ede8ff;
-    --text-soft: #c9c0e3;
-    --muted: #8d81a9;
-    --muted-2: #6d6288;
+    --sp-1: .4rem;
+    --sp-2: .75rem;
+    --sp-3: 1.15rem;
+    --sp-4: 1.75rem;
+    --sp-5: 2.5rem;
+    --sp-6: 4rem;
+    --sp-7: 6.5rem;
 
-    /* accents */
-    --violet: #a78bfa;
-    --violet-bright: #c9b0ff;
-    --violet-deep: #7c4dff;
-    --violet-ink: #0a0616;
-    --violet-dim: rgba(167, 139, 250, 0.13);
-    --violet-line: rgba(167, 139, 250, 0.3);
-    --mint: #7ef0c6;
-    --mint-dim: rgba(126, 240, 198, 0.09);
-    --amber: #ffc98a;
-    --rose: #ff8ab8;
-    --sky: #78d8ff;
-    --danger: #ff7a9c;
+    --r-sm: 8px;
+    --r-md: 14px;
+    --r-lg: 22px;
+    --r-xl: 34px;
 
-    /* type */
-    --font-display: "Space Grotesk", "Segoe UI", sans-serif;
-    --font-body: "Inter", "Segoe UI", sans-serif;
-    --font-serif: "Instrument Serif", Georgia, serif;
-    --font-mono: "JetBrains Mono", "Consolas", monospace;
+    --z-canvas: 1;
+    --z-header: 40;
+    --z-panel: 70;
+    --z-modal: 90;
+    --z-toast: 110;
 
-    /* layout */
-    --container: 1260px;
-    --gutter: clamp(20px, 4vw, 56px);
-    --header-height: 80px;
-
-    /* shape */
-    --radius-sm: 8px;
-    --radius-md: 12px;
-    --radius-lg: 18px;
-    --radius-xl: 24px;
-
-    /* motion */
-    --ease: cubic-bezier(0.22, 1, 0.36, 1);
-    --ease-soft: cubic-bezier(0.4, 0, 0.2, 1);
-
-    /* z */
-    --z-header: 100;
-    --z-menu: 90;
-    --z-dossier: 200;
-    --z-palette: 250;
-    --z-toast: 300;
+    --ease: cubic-bezier(.22, .7, .22, 1);
+    --t-fast: .18s var(--ease);
+    --t-mid: .38s var(--ease);
+    --t-slow: .72s var(--ease);
 }

@@ -1,133 +1,175 @@
-# Signal Atlas — Yassen Aboelhassan
+# Limitless Coast — Yassen Aboelhassan
 
-A violet, AI-inspired portfolio that maps **every public GitHub repository** as a node in a
-living atlas. Each node opens a dedicated, shareable **dossier** with its story, stack,
-highlights, honest status and links to source / live builds.
+An interactive island world starring **Gojo Satoru**, built as the portfolio of
+Yassen Aboelhassan. Four landmarks turn a portfolio into a place you can walk through:
+
+- **Limitless Lookout** — introduction, identity and a quick map of what Yassen builds.
+- **Cursed Forge** — every public repository from [github.com/yassen2005](https://github.com/yassen2005),
+  each with a custom emblem and a full project dossier.
+- **Six Eyes Archive** — skills, toolbelt and an interactive journey timeline.
+- **Domain Gate** — all original contact channels, social profiles, phone, email and CV.
 
 Live: **https://yassen2005.github.io/portfolio/**
 
-No build step, no framework, no bundler. Plain HTML, modular CSS and native ES modules,
-deployed directly from this repository with GitHub Pages.
+No framework, no bundler, no build step. Plain HTML, modular CSS and native ES modules,
+served directly from the `main` branch with GitHub Pages.
 
 ---
 
-## Concept
+## The island
 
-The site rejects the usual grid of identical project cards. Instead:
+The world is a hand-drawn HTML5 canvas scene at a fixed 1200 × 680 logical resolution,
+scaled crisply to any viewport. It renders sky, ocean, shoreline, terrain contours, paths,
+structures, vegetation, reflections, particles and Gojo himself — there are no stock assets
+or generated imagery in the artwork.
 
-- **The hero** is a neural field — a canvas-drawn constellation of project signals with a
-  glowing "YS" core. It reacts subtly to the pointer and switches off for reduced-motion users.
-- **The atlas** plots all repositories on a SVG neural map. Hovering a node highlights the
-  matching index row, and filters dim unrelated signals.
-- **The index** is a dense, editorial list — every repository gets a custom SVG emblem in its
-  own accent colour, not a stock thumbnail.
-- **The dossier** is a full-screen, hash-routed view (`#/atlas/<slug>`) with a two-column
-  layout: narrative and signal notes on the left, a live node readout, stack and actions on
-  the right. It is deep-linkable, keyboard-trappable and closes with Escape.
-- **The lab** embeds a playable minimax Tic-Tac-Toe opponent inside that project's dossier —
-  a browser port of the original Tkinter game.
+### Gojo Satoru
 
-The palette is a single cohesive deep-violet dark theme: near-black indigo surfaces, layered
-glass panels, violet-to-mint gradients, fine grid textures and deliberate motion. There is no
-light-theme toggle — the dark atlas is the identity.
+- White spiked hair with a soft sway, dark glasses with a Six Eyes glint, high-collar dark coat.
+- Idle breathing and a two-frame walk cycle with arm/leg swing.
+- Click or tap any landmark, path or patch of land to walk there.
+- **WASD** / **Arrow keys** for direct movement; clicking cancels the current route.
+- **Space** triggers a teleport dash with afterimages, a ripple and a 2.4-second cooldown.
+- Arriving at a landmark opens its zone automatically. Quick travel buttons in the station
+  dock and the header make exploration effortless on touch screens.
+
+Movement uses a small waypoint graph for landmark-to-landmark travel, direct interpolation
+for map clicks, and polygon bounds so Gojo stays on the island.
+
+### Lighting: real dark and light states
+
+The toggle does not invert colours. `js/island.js` owns two separately art-directed palettes:
+
+- **Night** — moonlit teal water, deep indigo-teal sky, stars, aurora bands, fireflies,
+  warm lantern and forge glow, cool stone and grass.
+- **Sun** — bright coastal sky, sunbeams and drifting clouds, turquoise water, sunlit sand
+  and green terrain, warm masonry and paper UI surfaces.
+
+CSS variables drive every interface surface while the canvas palette values are interpolated
+frame by frame, so the sky, sea, terrain, buildings, character contrast and particles all
+transition together. The choice is saved in `localStorage` and applied before first paint.
 
 ---
 
-## Live GitHub integration
+## GitHub integration
 
-`js/github.js` fetches:
+`js/github.js` requests:
 
 ```
-https://api.github.com/users/yassen2005/repos?per_page=100&sort=updated
+https://api.github.com/users/yassen2005/repos?per_page=100&type=owner&sort=updated
 ```
 
 - Results are cached in `sessionStorage` for 15 minutes to stay within the anonymous API limit.
-- `js/data.js` supplies curated copy, status, stack, accent colour and a hand-drawn emblem for
-  every known repository. Live facts (language, dates, stars, URLs) override the curated values.
-- Any **new** repository that is not yet curated is generated automatically from its API data,
-  so the atlas always reflects the complete public account.
-- If GitHub is rate-limited or offline, the curated index is shown instead — no empty state,
-  no broken page. The sync badge in the hero and the atlas toolbar reports the active source.
-- The refresh button (and the "Refresh GitHub index" palette command) forces a fresh request.
+- `js/data.js` supplies curated copy, status, stack, accent and a hand-drawn emblem for every
+  known repository. Live facts (language, dates, stars, URLs) override the curated values.
+- Any repository added later is generated automatically from its API data, so the Forge always
+  reflects the complete public account — including studies, prototypes and empty repos.
+- If GitHub is rate-limited or offline, the curated index renders instead. The sync badge in
+  the HUD and Forge toolbar reports `LIVE GITHUB`, `CACHED INDEX` or `CURATED INDEX`.
+- The refresh button forces a fresh request.
 
-Every public repository is included, including prototypes, studies, README-only and empty
-repositories. Honest labels are used throughout (`Live`, `Shipped`, `Study`, `Prototype`,
-`Playable here`, `Empty`) and no demo link is fabricated. The two repositories without working
-deployments have no live-demo link.
+All 12 public repositories are represented, including Tic-Tac-Toe AI, the Global Cancer
+Patient analysis, Gym Website, the Java/SQL Library Management System, the .NET marketplace,
+the vacuum simulation, the NLP and intrusion-detection studies, and the early archive repos.
+
+Project dossiers are hash-routed (`#/project/<slug>`) and include the full description, stack,
+highlights, honest status, dates, a direct repository link and any real demo. The Tic-Tac-Toe
+dossier embeds a playable browser port of the original Tkinter minimax opponent.
+
+---
+
+## Contact details preserved
+
+Everything from the original portfolio remains reachable in the Domain Gate:
+
+- Email: `yassenshazly253@gmail.com` (`mailto:` link and copy button)
+- Phone: `+20 115 947 8308` (`tel:` link)
+- WhatsApp: `https://wa.me/2001159478308`
+- GitHub: `https://github.com/yassen2005`
+- LinkedIn: `https://www.linkedin.com/in/yassen-aboelhassan/`
+- CV: `assets/Yassen_Shazly_CV.pdf` (download)
+- Location: Egypt · Africa/Cairo, with a live local clock
+- Live site: `https://yassen2005.github.io/portfolio/`
+- A compose form that opens the visitor's mail client prefilled. No backend, no false
+  “message sent” state.
 
 ---
 
 ## Structure
 
 ```
-index.html          Markup, content and section structure
+index.html           Shell, island stage, panels and dialogs
 css/
-  tokens.css        Design tokens: colours, type, spacing, z-index, motion
-  base.css          Reset, typography, buttons, chips, reveal, reduced motion
-  site.css          Header, hero, brief, capabilities, trace, contact, footer
-  atlas.css         Filters, neural map, index rows, dossier, lab, palette
+  tokens.css         Dark/light design tokens
+  base.css           Reset, typography, shared primitives
+  world.css          Header, island stage, pins, HUD, dock, footer
+  panels.css         Zone panels, Forge ledger, dossiers, Archive, Gate
 js/
-  data.js           Profile, curated project metadata and emblems selection
-  github.js         API fetch, caching, merge of live + curated data
-  emblems.js        Hand-drawn inline SVG emblems (one per project)
-  atlas.js          Filtering, map, index rows, dossier routing, sync
-  lab.js            Playable minimax Tic-Tac-Toe specimen
-  app.js            Shell: navigation, canvas field, clocks, palette, contact
+  data.js            Profile, curated project copy, skills and milestones
+  github.js          API fetch, caching, merge of live + curated data
+  emblems.js         Hand-drawn inline SVG emblem per project
+  island.js          Canvas island, Gojo art, movement, dash, palettes
+  panels.js          Zone views, project dossiers, sync, contact form
+  lab.js             Playable minimax Tic-Tac-Toe specimen
+  main.js            Theme, clocks, HUD, travel and toasts
 assets/
-  profile.jpg       Portrait
+  profile.jpg        Portrait
   Yassen_Shazly_CV.pdf  Downloadable CV
 ```
-
-All project detail views are generated from `js/data.js` + the GitHub API. To add a project,
-add an entry to `projects` in `js/data.js` (or just push a new repository and let the automatic
-fallback handle it).
 
 ---
 
 ## Run locally
 
-Because the site uses ES modules, it must be served over HTTP (opening `index.html` directly
-with `file://` will be blocked by the browser's module CORS rules).
+ES modules must be served over HTTP — opening `index.html` with `file://` will be blocked
+by browser module CORS rules.
 
 ```bash
+cd portfolio
+
 # Python 3
 python -m http.server 8000
 
-# or Node (npx)
+# or Node
 npx serve .
 ```
 
-Then open <http://localhost:8000>.
+Then open <http://localhost:8000>. All asset URLs are relative and routing uses URL hashes,
+so the site also works nested under `/portfolio/` on GitHub Pages without rewrites.
 
-The page also works when nested under a path (as on GitHub Pages at `/portfolio/`) because all
-asset URLs are relative and routing uses URL hashes — no server rewrites are needed.
+No install, build or compile command is required.
 
 ---
 
-## Deploy
+## Publish to GitHub Pages
 
-GitHub Pages is already configured for this repository, serving the `main` branch from the
-root folder. To publish changes:
+Pages is already configured for this repository, serving the `main` branch from the root.
+To publish changes:
 
 ```bash
+cd portfolio
 git add .
-git commit -m "Describe the change"
+git commit -m "Build the Limitless Coast island portfolio"
 git push origin main
 ```
 
-Pages rebuilds automatically. No build command or workflow file is required.
+If you need to clone from scratch first:
+
+```bash
+git clone https://github.com/yassen2005/portfolio.git
+cd portfolio
+```
+
+Pages rebuilds automatically after the push; no workflow file or deployment script is needed.
 
 ---
 
-## Accessibility & behaviour notes
+## Accessibility & behaviour
 
-- Keyboard shortcuts: `Ctrl/⌘ + K` opens the command palette, `Esc` closes the palette,
-  dossier or mobile menu. Arrow keys and Enter navigate palette results.
-- Focus is moved into and restored out of the dossier and palette; focus is trapped while a
-  dialog is open.
-- `prefers-reduced-motion` disables the canvas loop, typewriter, marquee, scan line and
-  reveal animations.
-- The contact form opens the visitor's mail client with a prefilled message — there is no
-  backend and no false "message sent" state.
-- All contact details from the previous portfolio are preserved: email, phone, WhatsApp,
-  GitHub, LinkedIn, location, local clock and the downloadable CV.
+- Landmarks are real buttons as well as canvas targets, so keyboard and touch users can
+  travel without pointer precision.
+- Panels and dossiers are focus-trapped dialogs: `Esc` closes them, focus returns to the
+  island on close, and deep links work on a fresh load.
+- `prefers-reduced-motion` freezes ambient animation while keeping movement and controls usable.
+- All colour pairings are authored for contrast in both lighting states; no reverse filter is used.
+- GitHub sync degrades gracefully, so the portfolio is never empty because of a network failure.
