@@ -1,0 +1,66 @@
+/* ============================================================
+   DESIGN TOKENS
+   ============================================================ */
+
+:root {
+    /* surfaces */
+    --bg: #06040e;
+    --bg-deep: #030208;
+    --surface: #0b0818;
+    --surface-2: #0f0b20;
+    --surface-3: #15102a;
+    --surface-raised: #17112e;
+
+    /* lines */
+    --line: rgba(181, 160, 255, 0.11);
+    --line-strong: rgba(181, 160, 255, 0.22);
+    --line-bright: rgba(196, 167, 255, 0.38);
+
+    /* ink */
+    --text: #ede8ff;
+    --text-soft: #c9c0e3;
+    --muted: #8d81a9;
+    --muted-2: #6d6288;
+
+    /* accents */
+    --violet: #a78bfa;
+    --violet-bright: #c9b0ff;
+    --violet-deep: #7c4dff;
+    --violet-ink: #0a0616;
+    --violet-dim: rgba(167, 139, 250, 0.13);
+    --violet-line: rgba(167, 139, 250, 0.3);
+    --mint: #7ef0c6;
+    --mint-dim: rgba(126, 240, 198, 0.09);
+    --amber: #ffc98a;
+    --rose: #ff8ab8;
+    --sky: #78d8ff;
+    --danger: #ff7a9c;
+
+    /* type */
+    --font-display: "Space Grotesk", "Segoe UI", sans-serif;
+    --font-body: "Inter", "Segoe UI", sans-serif;
+    --font-serif: "Instrument Serif", Georgia, serif;
+    --font-mono: "JetBrains Mono", "Consolas", monospace;
+
+    /* layout */
+    --container: 1260px;
+    --gutter: clamp(20px, 4vw, 56px);
+    --header-height: 80px;
+
+    /* shape */
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 18px;
+    --radius-xl: 24px;
+
+    /* motion */
+    --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    --ease-soft: cubic-bezier(0.4, 0, 0.2, 1);
+
+    /* z */
+    --z-header: 100;
+    --z-menu: 90;
+    --z-dossier: 200;
+    --z-palette: 250;
+    --z-toast: 300;
+}
