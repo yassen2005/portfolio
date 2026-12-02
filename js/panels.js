@@ -229,8 +229,16 @@ function contactTile(icon, label, value, href, external = false, rawValue = fals
 
 function gateMarkup() {
     return `
-        <p class="panel-lede">The Domain Gate is open. Every contact channel from the original portfolio is
-        preserved here — same email, same number, same profiles, same CV. Pick whichever route reaches me fastest.</p>
+        <div class="gate-intro">
+            <img src="${profile.avatar}" alt="Portrait of Yassen Aboelhassan" loading="lazy">
+            <div>
+                <span class="section-tag">The person behind the map</span>
+                <p class="panel-lede">The Domain Gate is open. I’m Yassen — a computer science student and junior
+                full-stack engineer who likes building things that feel considered, from layered APIs to small
+                details in the interface. Every channel from the original portfolio is preserved here. Pick
+                whichever route reaches me fastest.</p>
+            </div>
+        </div>
 
         <div class="gate-visual" aria-hidden="true">
             <svg viewBox="0 0 320 120" fill="none" stroke="currentColor">
@@ -248,7 +256,9 @@ function gateMarkup() {
             ${contactTile('WA', 'WhatsApp', '+20 115 947 8308', profile.whatsapp, true)}
             ${contactTile('GH', 'GitHub', '@' + profile.handle, profile.github, true)}
             ${contactTile('in', 'LinkedIn', 'yassen-aboelhassan', profile.linkedin, true)}
-            ${contactTile('CV', 'Résumé', 'Yassen_Shazly_CV.pdf', profile.cv)}
+            ${contactTile('CV', 'Human résumé', 'Read the story behind the CV', profile.resume)}
+            ${contactTile('PDF', 'Human CV PDF', 'Yassen_Shazly_CV_Human.pdf', profile.cvHuman)}
+            ${contactTile('DOC', 'Original PDF', 'Yassen_Shazly_CV.pdf', profile.cv)}
             ${contactTile('EG', 'Base', 'Egypt · <span data-clock>' + clockValue() + '</span> local', '#world', false, true)}
             ${contactTile('WEB', 'Live site', 'yassen2005.github.io/portfolio', profile.site, true)}
         </div>

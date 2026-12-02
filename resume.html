@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A human, print-ready résumé for Yassen Aboelhassan — junior full-stack engineer, computer science student, and builder of web, data and systems projects.">
+    <meta name="theme-color" content="#06131a">
+    <title>Résumé — Yassen Aboelhassan</title>
+    <script>
+        try {
+            var storedTheme = localStorage.getItem('lc-theme');
+            if (storedTheme === 'light' || storedTheme === 'dark') {
+                document.documentElement.setAttribute('data-theme', storedTheme);
+            }
+        } catch (error) { /* storage blocked — keep the night palette */ }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/tokens.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/resume.css">
+</head>
+<body class="resume-page">
+    <div class="resume-shell">
+        <nav class="resume-bar" aria-label="Résumé actions">
+            <a class="resume-back" href="./">← Back to the island</a>
+            <div>
+                <button type="button" id="printResume" class="btn btn-primary">Print / Save as PDF</button>
+                <a class="btn btn-ghost" href="assets/Yassen_Shazly_CV_Human.pdf" download>Human PDF</a>
+                <a class="btn btn-ghost" href="assets/Yassen_Shazly_CV.pdf" download>Original PDF</a>
+            </div>
+        </nav>
+
+        <main class="resume-paper">
+            <header class="resume-head">
+                <div>
+                    <p class="resume-kicker">RÉSUMÉ / HUMAN EDITION</p>
+                    <h1>Yassen Aboelhassan</h1>
+                    <p class="resume-role">Junior Full-Stack Engineer <span>·</span> Computer Science Student</p>
+                    <p class="resume-place">Cairo, Egypt <span>·</span> Available for internships and training opportunities</p>
+                    <div class="resume-contacts">
+                        <a href="mailto:yassenshazly253@gmail.com">yassenshazly253@gmail.com</a>
+                        <a href="tel:+201159478308">+20 115 947 8308</a>
+                        <a href="https://wa.me/2001159478308" target="_blank" rel="noopener">WhatsApp</a>
+                        <a href="https://github.com/yassen2005" target="_blank" rel="noopener">github.com/yassen2005</a>
+                        <a href="https://www.linkedin.com/in/yassen-aboelhassan/" target="_blank" rel="noopener">linkedin.com/in/yassen-aboelhassan</a>
+                    </div>
+                </div>
+                <figure class="resume-portrait">
+                    <img src="assets/profile.jpg" alt="Portrait of Yassen Aboelhassan">
+                </figure>
+            </header>
+
+            <section class="resume-summary">
+                <h2>A little about me</h2>
+                <p>I’m a computer science student who enjoys the whole journey of a feature — understanding the
+                problem, shaping the data behind it, and then making the interface feel calm and obvious. My work
+                moves between web interfaces, layered backends and machine-learning studies, but the thread is
+                always the same: build something clear, honest and useful.</p>
+                <p>I care about clean structure, readable code and the small details people actually notice. I’m
+                currently looking for a software engineering internship or training opportunity where I can keep
+                learning from real projects and contribute from day one.</p>
+            </section>
+
+            <div class="resume-grid">
+                <div class="resume-main">
+                    <section class="resume-section">
+                        <h2>Experience</h2>
+                        <article class="resume-entry">
+                            <div class="entry-head">
+                                <h3>Full-Stack Development Trainee — Digital Egypt Pioneers Initiative (DEPI)</h3>
+                                <time>2025 — Present</time>
+                            </div>
+                            <p>Working through a full-stack development programme with a focus on practical,
+                                production-shaped applications.</p>
+                            <ul>
+                                <li>Helped build a multi-role e-commerce platform covering admin, vendor and customer flows.</li>
+                                <li>Worked on product management, order processing, authentication and role-based access.</li>
+                                <li>Used MVC to keep responsibilities separated, and built/consumed RESTful APIs.</li>
+                                <li>Modelled product, user and order data across SQL and MongoDB concepts.</li>
+                                <li>Collaborated with teammates through Git and GitHub, including reviews and shared branches.</li>
+                            </ul>
+                        </article>
+                        <article class="resume-entry">
+                            <div class="entry-head">
+                                <h3>Student Member — IEEE</h3>
+                                <time>2026 — Present</time>
+                            </div>
+                            <p>Part of the student community, keeping up with talks, workshops and the wider engineering conversation.</p>
+                        </article>
+                    </section>
+
+                    <section class="resume-section">
+                        <h2>Selected work</h2>
+
+                        <article class="resume-project">
+                            <div class="entry-head">
+                                <h3>Limitless Coast — interactive portfolio island</h3>
+                                <time>2026</time>
+                            </div>
+                            <p>A hand-drawn canvas island with Gojo Satoru as the guide. Four landmarks lead to the
+                                introduction, a live GitHub repository archive, a skills timeline and contact routes.</p>
+                            <p class="project-tech">HTML5 · CSS · JavaScript · Canvas · GitHub API · GitHub Pages</p>
+                        </article>
+
+                        <article class="resume-project">
+                            <div class="entry-head">
+                                <h3>Library Management System</h3>
+                                <time>2026</time>
+                            </div>
+                            <p>A Java Swing desktop application for accounts, books, lending and returns, backed by SQL
+                                Server through a JDBC layer, with validation, JUnit tests and an Ant build.</p>
+                            <p class="project-tech">Java · Swing · SQL Server · JDBC · JUnit · Ant</p>
+                        </article>
+
+                        <article class="resume-project">
+                            <div class="entry-head">
+                                <h3>Sentinel X-1 — network intrusion detection</h3>
+                                <time>2026</time>
+                            </div>
+                            <p>An end-to-end study on CICIDS2017: leakage-aware sampling and SMOTE, model comparison,
+                                a Flask prediction API and a browser GUI, with the report and evaluation figures included.</p>
+                            <p class="project-tech">Python · LightGBM · scikit-learn · PCA · SMOTE · Flask</p>
+                        </article>
+
+                        <article class="resume-project">
+                            <div class="entry-head">
+                                <h3>Spam / Ham / Smishing Detector</h3>
+                                <time>2026</time>
+                            </div>
+                            <p>A text-classification study combining TF-IDF with hand-built security features, comparing
+                                five classifiers and documenting the results with learning curves and confusion matrices.</p>
+                            <p class="project-tech">Python · scikit-learn · XGBoost · TF-IDF · pandas</p>
+                        </article>
+
+                        <article class="resume-project">
+                            <div class="entry-head">
+                                <h3>Global Cancer Patient Analysis</h3>
+                                <time>2026</time>
+                            </div>
+                            <p>A 2015–2024 data study moving from cleaning and encoding to Random Forest regression,
+                                evaluated with MSE and R² and paired with a short presentation deck.</p>
+                            <p class="project-tech">Python · pandas · scikit-learn · seaborn · Jupyter</p>
+                        </article>
+
+                        <article class="resume-project">
+                            <div class="entry-head">
+                                <h3>TechXpress Marketplace</h3>
+                                <time>2026</time>
+                            </div>
+                            <p>A layered ASP.NET Core marketplace split into API, business-logic and data-access projects,
+                                with JWT auth, EF Core, Swagger and MailKit. The source is archived as a zip in the repo.</p>
+                            <p class="project-tech">ASP.NET Core · C# · EF Core · JWT · MailKit</p>
+                        </article>
+
+                        <article class="resume-project">
+                            <div class="entry-head">
+                                <h3>Tic-Tac-Toe AI &amp; Vacuum Cleaner Simulation</h3>
+                                <time>2025 — 2026</time>
+                            </div>
+                            <p>A Tkinter game with an unbeatable minimax mode, and a Pygame robot-vacuum simulation where
+                                battery capacity and room size shape the cleaning route.</p>
+                            <p class="project-tech">Python · Tkinter · Pygame · Game logic · Simulation</p>
+                        </article>
+                    </section>
+                </div>
+
+                <aside class="resume-side">
+                    <section class="resume-section">
+                        <h2>Education</h2>
+                        <article class="resume-entry">
+                            <div class="entry-head">
+                                <h3>Bachelor of Computer Science</h3>
+                                <time>10/2023 — 06/2027</time>
+                            </div>
+                            <p>Egyptian E-Learning University (EELU), Cairo</p>
+                            <p class="muted">Grade: Very Good</p>
+                        </article>
+                    </section>
+
+                    <section class="resume-section">
+                        <h2>Skills</h2>
+                        <div class="skill-group">
+                            <h3>Languages</h3>
+                            <p>C++, Java, JavaScript, Python, C#, SQL</p>
+                        </div>
+                        <div class="skill-group">
+                            <h3>Front end</h3>
+                            <p>HTML5, CSS3, JavaScript, Bootstrap, Angular, responsive layout, Canvas</p>
+                        </div>
+                        <div class="skill-group">
+                            <h3>Back end &amp; data</h3>
+                            <p>Node.js, Express, ASP.NET Core, REST APIs, MongoDB, SQL Server, EF Core</p>
+                        </div>
+                        <div class="skill-group">
+                            <h3>Machine learning</h3>
+                            <p>Python, NumPy, pandas, scikit-learn, XGBoost, LightGBM, SVM, TF-IDF</p>
+                        </div>
+                        <div class="skill-group">
+                            <h3>Fundamentals &amp; tools</h3>
+                            <p>Data structures, algorithms, OOP, problem solving, Git, GitHub, Jupyter, JUnit, Ant</p>
+                        </div>
+                    </section>
+
+                    <section class="resume-section">
+                        <h2>Certificates</h2>
+                        <div class="cert-row"><b>HCIA — Artificial Intelligence</b><span>National Telecommunication Institute</span></div>
+                        <div class="cert-row"><b>MEAN Stack Development</b><span>Information Technology Institute</span></div>
+                    </section>
+
+                    <section class="resume-section">
+                        <h2>Languages</h2>
+                        <p>Arabic — Native</p>
+                        <p>English — Professional working proficiency</p>
+                    </section>
+
+                    <section class="resume-section resume-look">
+                        <h2>What I’m looking for</h2>
+                        <p>A team where I can grow as a software engineer while contributing to real products —
+                            especially around full-stack development, backend services or applied AI. If that sounds
+                            like your team, please get in touch.</p>
+                    </section>
+                </aside>
+            </div>
+
+            <footer class="resume-footer">
+                <span>YASSEN ABOELHASSAN · CAIRO, EGYPT</span>
+                <span>Updated for the Limitless Coast portfolio · <span id="resumeYear">2026</span></span>
+            </footer>
+        </main>
+    </div>
+
+    <script>
+        document.getElementById('printResume').addEventListener('click', function () { window.print(); });
+        document.getElementById('resumeYear').textContent = String(new Date().getFullYear());
+    </script>
+</body>
+</html>

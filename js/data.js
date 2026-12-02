@@ -18,6 +18,8 @@ export const profile = {
     linkedin: 'https://www.linkedin.com/in/yassen-aboelhassan/',
     whatsapp: 'https://wa.me/2001159478308',
     cv: 'assets/Yassen_Shazly_CV.pdf',
+    cvHuman: 'assets/Yassen_Shazly_CV_Human.pdf',
+    resume: 'resume.html',
     avatar: 'assets/profile.jpg',
     site: 'https://yassen2005.github.io/portfolio/'
 };

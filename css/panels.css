@@ -488,6 +488,25 @@ body.has-panel { overflow: hidden; }
    04 — GATE / CONTACT
    ============================================================ */
 
+.gate-intro {
+    display: grid;
+    grid-template-columns: 104px minmax(0, 1fr);
+    gap: 20px;
+    align-items: start;
+    margin-bottom: 30px;
+}
+.gate-intro > img {
+    width: 104px;
+    height: 124px;
+    object-fit: cover;
+    border: 1px solid var(--line-strong);
+    border-radius: 14px;
+    filter: saturate(.92) contrast(1.05);
+}
+:root[data-theme='light'] .gate-intro > img { filter: saturate(1.05) contrast(1); }
+.gate-intro .section-tag { margin-bottom: 10px; }
+.gate-intro .panel-lede { margin-bottom: 0; }
+
 .gate-visual {
     position: relative;
     height: 150px;
@@ -557,7 +576,8 @@ a.contact-tile:hover { border-color: var(--accent); transform: translateY(-3px);
     .panel-head, .project-modal-head { padding: 16px 18px; }
     .panel-head h2 { font-size: var(--step-1); }
     .panel-body, .project-modal-body { padding: 22px 18px 50px; }
-    .intro-hero, .project-layout { grid-template-columns: 1fr; }
+    .intro-hero, .project-layout, .gate-intro { grid-template-columns: 1fr; }
+    .gate-intro > img { width: 92px; height: 108px; }
     .portrait-frame { max-width: 220px; }
     .intro-grid, .skill-map, .contact-list, .form-grid { grid-template-columns: 1fr; }
     .ledger-row { grid-template-columns: 44px minmax(0, 1fr); gap: 12px; padding: 13px; }

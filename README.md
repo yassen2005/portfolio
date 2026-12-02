@@ -7,7 +7,7 @@ Yassen Aboelhassan. Four landmarks turn a portfolio into a place you can walk th
 - **Cursed Forge** — every public repository from [github.com/yassen2005](https://github.com/yassen2005),
   each with a custom emblem and a full project dossier.
 - **Six Eyes Archive** — skills, toolbelt and an interactive journey timeline.
-- **Domain Gate** — all original contact channels, social profiles, phone, email and CV.
+- **Domain Gate** — the portrait and all original contact channels, social profiles, phone, email and CV. The main island hero also shows the photo and quick-contact links immediately.
 
 Live: **https://yassen2005.github.io/portfolio/**
 
@@ -80,14 +80,17 @@ dossier embeds a playable browser port of the original Tkinter minimax opponent.
 
 ## Contact details preserved
 
-Everything from the original portfolio remains reachable in the Domain Gate:
+Everything from the original portfolio remains reachable in the Domain Gate, and the portrait plus
+primary contact links are also visible straight away in the island hero:
 
 - Email: `yassenshazly253@gmail.com` (`mailto:` link and copy button)
 - Phone: `+20 115 947 8308` (`tel:` link)
 - WhatsApp: `https://wa.me/2001159478308`
 - GitHub: `https://github.com/yassen2005`
 - LinkedIn: `https://www.linkedin.com/in/yassen-aboelhassan/`
-- CV: `assets/Yassen_Shazly_CV.pdf` (download)
+- Résumé: `resume.html` — a warmer, human, print-ready CV with a browser “Save as PDF” button
+- Human CV PDF: `assets/Yassen_Shazly_CV_Human.pdf` (generated from the résumé)
+- Original CV: `assets/Yassen_Shazly_CV.pdf` (download)
 - Location: Egypt · Africa/Cairo, with a live local clock
 - Live site: `https://yassen2005.github.io/portfolio/`
 - A compose form that opens the visitor's mail client prefilled. No backend, no false
@@ -98,12 +101,14 @@ Everything from the original portfolio remains reachable in the Domain Gate:
 ## Structure
 
 ```
-index.html           Shell, island stage, panels and dialogs
+index.html           Shell, island stage, hero identity card, panels and dialogs
+resume.html          Human, print-ready résumé with original PDF link
 css/
   tokens.css         Dark/light design tokens
   base.css           Reset, typography, shared primitives
-  world.css          Header, island stage, pins, HUD, dock, footer
+  world.css          Header, island stage, pins, HUD, dock, hero card, footer
   panels.css         Zone panels, Forge ledger, dossiers, Archive, Gate
+  resume.css         Editorial résumé layout and print stylesheet
 js/
   data.js            Profile, curated project copy, skills and milestones
   github.js          API fetch, caching, merge of live + curated data
@@ -113,8 +118,9 @@ js/
   lab.js             Playable minimax Tic-Tac-Toe specimen
   main.js            Theme, clocks, HUD, travel and toasts
 assets/
-  profile.jpg        Portrait
-  Yassen_Shazly_CV.pdf  Downloadable CV
+  profile.jpg                 Portrait
+  Yassen_Shazly_CV.pdf        Original downloadable CV
+  Yassen_Shazly_CV_Human.pdf  Warmer print-generated CV
 ```
 
 ---
